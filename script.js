@@ -63,13 +63,13 @@
     box.hidden = false;
     requestAnimationFrame(() => box.classList.add('open'));
     document.body.style.overflow = 'hidden';
-    box.querySelector('.lightbox__close').focus();
+    box.querySelector('.lightbox__close').focus({ preventScroll: true });
   };
   const close = () => {
     box.classList.remove('open');
     document.body.style.overflow = '';
     setTimeout(() => { box.hidden = true; big.removeAttribute('src'); }, 200);
-    if (lastFocus) lastFocus.focus();
+    if (lastFocus) lastFocus.focus({ preventScroll: true });
   };
 
   document.querySelectorAll('.gallery img, .cover img, .about__fig img').forEach(img => {
