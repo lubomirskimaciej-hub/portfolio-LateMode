@@ -48,3 +48,35 @@
   // nie traktuj przeciągnięcia jako kliknięcia w kartę
   track.addEventListener('click', e => { if (moved) { e.preventDefault(); moved = false; } }, true);
 })();
+
+// Podgląd zdjęć — kliknij pracę, żeby ją powiększyć
+(() => {
+  const box = document.getElementById('lightbox');
+  if (!box) return;
+  const big = box.querySelector('img');
+  let lastFocus = null;
+
+  const open = (img) => {
+    lastFocus = document.activeElement;
+    big.src = img.currentSrc || img.src;
+    big.alt = img.alt;
+    box.hidden = false;
+    requestAnimationFrame(() => box.classList.add('open'));
+    document.body.style.overflow = 'hidden';
+    box.querySelector('.lightbox__close').focus();
+  };
+  const close = () => {
+    box.classList.remove('open');
+    document.body.style.overflow = '';
+    setTimeout(() => { box.hidden = true; big.removeAttribute('src'); }, 200);
+    if (lastFocus) lastFocus.focus();
+  };
+
+  document.querySelectorAll('.gallery img, .cover img, .about__fig img').forEach(img => {
+    img.tabIndex = 0;
+    img.addEventListener('click', () => open(img));
+    img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
+  });
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
+})();

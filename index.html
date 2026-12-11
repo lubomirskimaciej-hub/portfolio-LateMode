@@ -43,7 +43,7 @@
 
     <div class="hero__mid">
       <p class="hero__lead">Plakat, branding i social media z wyraźnym charakterem.</p>
-      <ul class="hero__tags">
+      <ul class="hero__tags" aria-label="Specjalizacje">
         <li>Plakat</li><li>Identyfikacja</li><li>Social media</li><li>Fotografia</li>
       </ul>
     </div>
@@ -143,7 +143,7 @@
       </div>
     </div>
     <div class="gallery">
-      <div class="row" style="--cols:1fr 1fr 1fr"><img style="--ar:442/620" src="assets/img/dior-cover.webp" alt="Royalty in Exile — okładka" loading="lazy"><img style="--ar:442/620" src="assets/img/dior-blue.webp" alt="Royalty in Exile — plakat" loading="lazy"><img style="--ar:442/620" src="assets/img/dior-book1.webp" alt="Royalty in Exile — monografia" loading="lazy"></div>
+      <div class="row m-2-last" style="--cols:1fr 1fr 1fr"><img style="--ar:442/620" src="assets/img/dior-cover.webp" alt="Royalty in Exile — okładka" loading="lazy"><img style="--ar:442/620" src="assets/img/dior-blue.webp" alt="Royalty in Exile — plakat" loading="lazy"><img style="--ar:442/620" src="assets/img/dior-book1.webp" alt="Royalty in Exile — monografia" loading="lazy"></div>
       <div class="row"><img style="--ar:1354/909" src="assets/img/dior-lift.webp" alt="Royalty in Exile — plakaty w windzie" loading="lazy"></div>
       <div class="row"><img style="--ar:1354/958" src="assets/img/dior-viz.webp" alt="Royalty in Exile — monografia, wizualizacja" loading="lazy"></div>
     </div>
@@ -182,8 +182,8 @@
       </div>
     </div>
     <div class="gallery">
-      <div class="row" style="--cols:1fr 1fr 1fr 1fr"><img style="--ar:328/464" src="assets/img/kanye.webp" alt="Plakat Kanye West" loading="lazy"><img style="--ar:328/464" src="assets/img/col.webp" alt="Plakat City of Lights" loading="lazy"><img style="--ar:328/464" src="assets/img/drake.webp" alt="Plakat Drake" loading="lazy"><img style="--ar:328/464" src="assets/img/away-m.webp" alt="Plakat Away — mockup" loading="lazy"></div>
-      <div class="row" style="--cols:577fr 355fr 355fr"><img style="--ar:577/502" src="assets/img/col-m.webp" alt="Plakat City of Lights — mockup" loading="lazy"><img style="--ar:355/502" src="assets/img/kendrick.webp" alt="Plakat Kendrick Lamar" loading="lazy"><img style="--ar:355/502" src="assets/img/jcole.webp" alt="Plakat J. Cole" loading="lazy"></div>
+      <div class="row m-2" style="--cols:1fr 1fr 1fr 1fr"><img style="--ar:328/464" src="assets/img/kanye.webp" alt="Plakat Kanye West" loading="lazy"><img style="--ar:328/464" src="assets/img/col.webp" alt="Plakat City of Lights" loading="lazy"><img style="--ar:328/464" src="assets/img/drake.webp" alt="Plakat Drake" loading="lazy"><img style="--ar:328/464" src="assets/img/away-m.webp" alt="Plakat Away — mockup" loading="lazy"></div>
+      <div class="row m-2-first" style="--cols:577fr 355fr 355fr"><img style="--ar:577/502" src="assets/img/col-m.webp" alt="Plakat City of Lights — mockup" loading="lazy"><img style="--ar:355/502" src="assets/img/kendrick.webp" alt="Plakat Kendrick Lamar" loading="lazy"><img style="--ar:355/502" src="assets/img/jcole.webp" alt="Plakat J. Cole" loading="lazy"></div>
     </div>
   </section>
 
@@ -202,7 +202,7 @@
     </div>
     <div class="gallery">
       <div class="row" style="--cols:1fr 1fr 1fr"><img style="--ar:442/314" src="assets/img/kof-logo.webp" alt="Kofeina — logo" loading="lazy"><img style="--ar:442/314" src="assets/img/kof-brand.webp" alt="Kofeina — logotyp z hasłem" loading="lazy"><img style="--ar:442/314" src="assets/img/kof-pattern.webp" alt="Kofeina — pattern" loading="lazy"></div>
-      <div class="row" style="--cols:2fr 1fr"><img style="--ar:893/673" src="assets/img/kof-mugs.webp" alt="Kofeina — kubki" loading="lazy"><img style="--ar:447/673" src="assets/img/kof-cup.webp" alt="Kofeina — kubek na wynos" loading="lazy"></div>
+      <div class="row m-keep" style="--cols:2fr 1fr"><img style="--ar:893/673" src="assets/img/kof-mugs.webp" alt="Kofeina — kubki" loading="lazy"><img style="--ar:447/673" src="assets/img/kof-cup.webp" alt="Kofeina — kubek na wynos" loading="lazy"></div>
       <div class="row"><img style="--ar:1354/903" src="assets/img/kof-sign.webp" alt="Kofeina — szyld" loading="lazy"></div>
     </div>
   </section>
@@ -265,6 +265,11 @@
   <a href="#hero" aria-label="Na górę"><img src="assets/monogram-stopka.svg" alt="Monogram LM" width="38" height="24"></a>
   <p class="label">© 2026 Maciej Lubomirski · Late Mode · Wszelkie prawa zastrzeżone</p>
 </footer>
+
+<div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Podgląd pracy">
+  <button class="lightbox__close" aria-label="Zamknij podgląd">×</button>
+  <img alt="">
+</div>
 
 <script src="script.js"></script>
 </body>
