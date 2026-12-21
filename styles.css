@@ -216,6 +216,7 @@ main, .footer { max-width: 1440px; margin: 0 auto; }
 .contact__right { text-align: right; font-weight: 500; font-size: clamp(18px, 1.53vw, 22px); }
 .contact__right p { line-height: 1.32; opacity: .75; margin-top: 10px; }
 .social { display: inline-block; position: relative; padding-bottom: 2px; }
+.social + br + .social { margin-top: 6px; }
 .social::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: var(--cream); opacity: 0; transition: opacity .2s var(--ease); }
 .social:hover::after, .social:focus-visible::after { opacity: 1; }
 
