@@ -365,8 +365,7 @@ main, .footer { max-width: 1440px; margin: 0 auto; }
   .row.m-2-first { grid-template-columns: 1fr 1fr; }
   .row.m-2-first > :first-child { grid-column: 1 / -1; }
   .row.m-2-last { grid-template-columns: 1fr 1fr; }
-  .row.m-feature { grid-template-columns: 1fr 1fr; }
-  .row.m-feature > :first-child { grid-column: 1 / -1; grid-row: auto; height: auto; aspect-ratio: var(--ar); }
+  .row.feature > :first-child { grid-row: auto; height: auto; aspect-ratio: var(--ar); }
   .row.m-2-last > :last-child { grid-column: 1 / -1; --ar: 4 / 3 !important; aspect-ratio: 4 / 3; }
 
   /* kontakt */
