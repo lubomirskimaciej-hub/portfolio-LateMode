@@ -80,3 +80,33 @@
   box.addEventListener('click', close);
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
 })();
+
+// Język: bramka wyboru (pierwsza wizyta) + przełącznik PL / EN w nawigacji
+(() => {
+  const root = document.documentElement;
+  const KEY = 'lm-lang';
+  const save = (l) => { try { localStorage.setItem(KEY, l); } catch (e) {} };
+
+  // linki przełącznika zapamiętują wybór
+  document.querySelectorAll('[data-lang]').forEach(a => {
+    a.addEventListener('click', () => save(a.dataset.lang));
+  });
+
+  const gate = document.getElementById('langgate');
+  if (!gate || !root.classList.contains('lang-gate')) return;
+  gate.focus({ preventScroll: true });
+
+  const pick = (lang, href) => {
+    save(lang);
+    if (lang === root.lang) {
+      gate.classList.add('out');
+      setTimeout(() => { root.classList.remove('lang-gate'); gate.remove(); }, 350);
+    } else {
+      location.href = href + location.hash;
+    }
+  };
+  gate.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(b.dataset.pick, b.dataset.href)));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && document.getElementById('langgate')) pick(root.lang, '');
+  });
+})();

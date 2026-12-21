@@ -5,10 +5,11 @@ Portfolio Macieja Lubomirskiego (graphic designer, Trójmiasto). Statyczna stron
 ## Struktura
 
 ```
-index.html      treść strony
+index.html      treść strony (PL)
+en/index.html   wersja angielska — przy zmianie treści popraw oba pliki
 styles.css      wygląd (kolory i rozmiary w :root na górze)
 fonts.css       fonty hostowane lokalnie (Anton, Archivo Narrow, Instrument Serif, Inter — licencja SIL OFL)
-script.js       karuzela „Wybrane prace” (strzałki + przeciąganie)
+script.js       karuzela, podgląd zdjęć, wybór języka
 assets/img/     prace w formacie WebP
 assets/fonts/   pliki fontów
 ```
@@ -18,6 +19,10 @@ assets/fonts/   pliki fontów
 1. Wrzuć plik do `assets/img/` (najlepiej `.webp`, max ~1800 px szerokości).
 2. W `index.html` znajdź sekcję projektu i zmień `src` w odpowiednim `<img>`.
 3. Proporcje kafelka ustawia `style="--ar:szerokość/wysokość"`.
+
+## Wersje językowe
+
+Przy pierwszej wizycie strona pokazuje rozmytą bramkę z wyborem ENG / PL. Wybór zapisuje się w przeglądarce (`localStorage`, klucz `lm-lang`) i przy kolejnych wejściach strona sama przechodzi do wybranej wersji. Przełącznik PL / EN jest też w nawigacji.
 
 ## Podgląd lokalnie
 

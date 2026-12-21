@@ -12,8 +12,21 @@
   <link rel="icon" href="assets/monogram-lm.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/archivo-narrow-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="fonts.css?v=4">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="alternate" hreflang="pl" href="https://latemode.pl/">
+  <link rel="alternate" hreflang="en" href="https://latemode.pl/en/">
+  <link rel="alternate" hreflang="x-default" href="https://latemode.pl/">
+  <script>
+    /* wybór języka: zapamiętany → przekieruj, brak → pokaż bramkę */
+    (function () {
+      var d = document.documentElement, l = null, pl = d.lang === 'pl';
+      try { l = localStorage.getItem('lm-lang'); } catch (e) {}
+      if (l === 'en' && pl) { location.replace('en/' + location.hash); return; }
+      if (l === 'pl' && !pl) { location.replace('../' + location.hash); return; }
+      if (!l) d.classList.add('lang-gate');
+    })();
+  </script>
+  <link rel="stylesheet" href="fonts.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -25,7 +38,12 @@
     <a class="link" href="#o-mnie">O mnie</a>
     <a class="link" href="#kontakt">Kontakt</a>
   </nav>
-  <a class="link nav__cta" href="#kontakt">Napisz →</a>
+  <div class="nav__right">
+    <div class="lang" aria-label="Język">
+      <a href="./" data-lang="pl" aria-current="true" hreflang="pl" lang="pl">PL</a><span>/</span><a href="en/" data-lang="en" hreflang="en" lang="en">EN</a>
+    </div>
+    <a class="link nav__cta" href="#kontakt">Napisz →</a>
+  </div>
 </header>
 
 <main>
@@ -271,6 +289,19 @@
   <img alt="">
 </div>
 
-<script src="script.js?v=4"></script>
+<!-- Wybór języka (pierwsza wizyta) -->
+<div class="langgate" id="langgate" tabindex="-1" role="dialog" aria-modal="true" aria-label="Wybierz język / Choose language">
+  <img class="langgate__mono" src="assets/monogram-lm.svg" alt="Late Mode" width="70" height="45">
+  <div class="langgate__label">
+    <p class="label cream">Wybierz język</p>
+    <p class="label">Choose language</p>
+  </div>
+  <div class="langgate__choices">
+    <button class="langgate__btn" data-pick="en" data-href="en/" lang="en"><img src="assets/flag-gb.svg" alt="" width="54" height="34"><span class="langgate__code">ENG</span><span class="langgate__name">English</span></button>
+    <button class="langgate__btn" data-pick="pl" data-href="./" lang="pl"><img src="assets/flag-pl.svg" alt="" width="54" height="34"><span class="langgate__code">PL</span><span class="langgate__name">Polski</span></button>
+  </div>
+</div>
+
+<script src="script.js?v=5"></script>
 </body>
 </html>
