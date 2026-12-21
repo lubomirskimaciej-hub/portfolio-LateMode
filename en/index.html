@@ -7,7 +7,9 @@
   <meta name="description" content="Maciej Lubomirski — graphic designer based in Tricity, Poland. Posters, branding and social media. Work signed as Late Mode.">
   <meta property="og:title" content="Maciej Lubomirski — Portfolio 2026">
   <meta property="og:description" content="Posters, branding and social media with a distinct character.">
-  <meta property="og:image" content="../assets/img/bigi.webp">
+  <meta property="og:image" content="https://latemode.pl/assets/img/bigi.webp">
+  <meta property="og:url" content="https://latemode.pl/en/">
+  <meta property="og:locale" content="en_GB">
   <meta name="theme-color" content="#0d0a0a">
   <link rel="icon" href="../assets/monogram-lm.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/archivo-narrow-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,8 +22,12 @@
     (function () {
       var d = document.documentElement, l = null, pl = d.lang === 'pl';
       try { l = localStorage.getItem('lm-lang'); } catch (e) {}
-      if (l === 'en' && pl) { location.replace('en/' + location.hash); return; }
-      if (l === 'pl' && !pl) { location.replace('../' + location.hash); return; }
+      /* kotwice sekcji mają różne nazwy w PL i EN */
+      var m = { '#o-mnie': '#about', '#prace': '#work', '#plakaty': '#posters', '#kontakt': '#contact' }, r = {}, k;
+      for (k in m) r[m[k]] = k;
+      window.lmHash = function (to) { var h = location.hash; return (to === 'en' ? m[h] : r[h]) || h; };
+      if (l === 'en' && pl) { location.replace('en/' + lmHash('en')); return; }
+      if (l === 'pl' && !pl) { location.replace('../' + lmHash('pl')); return; }
       if (!l) d.classList.add('lang-gate');
     })();
   </script>
@@ -303,6 +309,6 @@
   </div>
 </div>
 
-<script src="../script.js?v=5"></script>
+<script src="../script.js?v=6"></script>
 </body>
 </html>

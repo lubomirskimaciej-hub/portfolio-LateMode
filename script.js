@@ -89,7 +89,13 @@
 
   // linki przełącznika zapamiętują wybór
   document.querySelectorAll('[data-lang]').forEach(a => {
-    a.addEventListener('click', () => save(a.dataset.lang));
+    a.addEventListener('click', e => {
+      save(a.dataset.lang);
+      if (a.dataset.lang !== root.lang && window.lmHash && location.hash) {
+        e.preventDefault();
+        location.href = a.getAttribute('href') + lmHash(a.dataset.lang);
+      }
+    });
   });
 
   const gate = document.getElementById('langgate');
@@ -102,7 +108,7 @@
       gate.classList.add('out');
       setTimeout(() => { root.classList.remove('lang-gate'); gate.remove(); }, 350);
     } else {
-      location.href = href + location.hash;
+      location.href = href + (window.lmHash ? lmHash(lang) : '');
     }
   };
   gate.querySelectorAll('button').forEach(b => b.addEventListener('click', () => pick(b.dataset.pick, b.dataset.href)));
