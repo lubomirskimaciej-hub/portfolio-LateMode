@@ -192,7 +192,8 @@ main, .footer { max-width: 1440px; margin: 0 auto; }
 .row { display: grid; grid-template-columns: var(--cols, 1fr); gap: 14px; }
 .row img { width: 100%; aspect-ratio: var(--ar); object-fit: cover; height: auto; }
 /* duży plakat po lewej, dwa mniejsze jeden pod drugim po prawej */
-.row.feature > :first-child { grid-row: span 2; height: 100%; aspect-ratio: auto; }
+.row.feature > :first-child { grid-row: span 3; height: 100%; aspect-ratio: auto; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 
 /* ===== Kontakt ===== */
 .contact {
@@ -366,6 +367,7 @@ main, .footer { max-width: 1440px; margin: 0 auto; }
   .row.m-2-first > :first-child { grid-column: 1 / -1; }
   .row.m-2-last { grid-template-columns: 1fr 1fr; }
   .row.feature > :first-child { grid-row: auto; height: auto; aspect-ratio: var(--ar); }
+  .pair { gap: 10px; }
   .row.m-2-last > :last-child { grid-column: 1 / -1; --ar: 4 / 3 !important; aspect-ratio: 4 / 3; }
 
   /* kontakt */
