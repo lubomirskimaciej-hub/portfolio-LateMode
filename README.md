@@ -11,6 +11,7 @@ styles.css      wygląd (kolory i rozmiary w :root na górze)
 fonts.css       fonty hostowane lokalnie (Anton, Archivo Narrow, Instrument Serif, Inter — licencja SIL OFL)
 script.js       karuzela, podgląd zdjęć, wybór języka
 assets/img/     prace w formacie WebP
+assets/video/   filmy bez dźwięku (MP4, 720 px szerokości)
 assets/fonts/   pliki fontów
 ```
 

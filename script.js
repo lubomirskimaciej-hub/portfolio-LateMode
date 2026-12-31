@@ -81,6 +81,28 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
 })();
 
+// Film w galerii — gra bez dźwięku, gdy jest na ekranie
+(() => {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-film]').forEach(v => {
+    const wrap = v.parentElement, btn = wrap.querySelector('.film__btn');
+    let stopped = still;                       // zatrzymany ręcznie albo ograniczony ruch
+    const sync = () => {
+      wrap.classList.toggle('playing', !v.paused);
+      btn.setAttribute('aria-label', v.paused ? btn.dataset.play : btn.dataset.pause);
+    };
+    const play = () => { const p = v.play(); if (p) p.catch(() => {}); };
+    const toggle = () => { stopped = !v.paused; if (stopped) v.pause(); else play(); };
+    v.addEventListener('play', sync);
+    v.addEventListener('pause', sync);
+    v.addEventListener('click', toggle);
+    btn.addEventListener('click', toggle);
+    if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) v.pause(); else if (!stopped) play();
+    }, { threshold: .35 }).observe(v);
+  });
+})();
+
 // Język: bramka wyboru (pierwsza wizyta) + przełącznik PL / EN w nawigacji
 (() => {
   const root = document.documentElement;

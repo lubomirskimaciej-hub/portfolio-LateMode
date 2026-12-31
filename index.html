@@ -32,7 +32,7 @@
     })();
   </script>
   <link rel="stylesheet" href="fonts.css?v=5">
-  <link rel="stylesheet" href="styles.css?v=21">
+  <link rel="stylesheet" href="styles.css?v=22">
 </head>
 <body>
 
@@ -104,6 +104,10 @@
   <!-- Wybrane prace -->
   <section class="works" id="prace">
     <div class="carousel" data-carousel>
+      <a class="card" href="#rift">
+        <div class="card__img"><img src="assets/img/rift-warm-rock.webp" alt="" loading="lazy"></div>
+        <p class="card__title">rift</p><p class="card__count">15 prac</p>
+      </a>
       <a class="card" href="#polsup">
         <div class="card__img"><img src="assets/img/polsup-caffeine.webp" alt="" loading="lazy"></div>
         <p class="card__title">Polsup</p><p class="card__count">11 prac</p>
@@ -146,14 +150,40 @@
       <button class="arrow" data-dir="1" aria-label="Następna praca">→</button>
     </div>
     <div class="works__foot">
-      <p class="works__num">09</p>
+      <p class="works__num">10</p>
       <p class="works__sub">wybranych prac</p>
     </div>
   </section>
 
-  <!-- 01 Polsup -->
-  <section class="project" id="polsup">
+  <!-- 01 rift -->
+  <section class="project" id="rift">
     <div class="project__head">
+      <div class="cover full tall"><img src="assets/img/rift-cover.webp" alt="rift — flakon warm rock na mokrej skale" loading="lazy"></div>
+      <div class="panel" style="--panel:#1f2226;--ink:#eef2f4">
+        <div class="panel__meta"><span class="mark">Identyfikacja i opakowania</span><span>2026</span></div>
+        <h2 class="panel__title">rift</h2>
+        <div class="panel__body">
+          <p class="panel__desc">Marka zapachów do domu, która zaczęła się od zdjęcia skały. Pęknięcie, w które wpadło słońce, obrysowałem i użyłem jako litery „i”, a kamyk obok został jej kropką. Ta sama linia rozrywa pudełko, a korek flakonu wygląda jak kamień podniesiony z ziemi. Wszystkie kolory pochodzą z tego jednego zdjęcia.</p>
+          <dl class="panel__spec"><dt>Zakres</dt><dd>Nazwa, logo, flakon, świece, opakowanie, plakaty, rolka</dd><dt>Narzędzia</dt><dd>Figma, Blender, AI</dd></dl>
+        </div>
+        <p class="panel__note">Projekt koncepcyjny. Marka i produkty są fikcyjne.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="row m-2" style="--cols:repeat(4,1fr)"><img style="--ar:3/8" src="assets/img/rift-logo-1.webp" alt="rift — zdjęcie skały z pęknięciem" loading="lazy"><img style="--ar:3/8" src="assets/img/rift-logo-2.webp" alt="rift — obrys pęknięcia i kamyka" loading="lazy"><img style="--ar:3/8" src="assets/img/rift-logo-3.webp" alt="rift — pęknięcie ustawione pionowo" loading="lazy"><img style="--ar:3/8" src="assets/img/rift-logo-4.webp" alt="rift — gotowe logo z pęknięciem jako literą i" loading="lazy"></div>
+      <div class="row m-2-first" style="--cols:.5625fr .8fr .8fr"><div class="film" style="--ar:9/16"><video src="assets/video/rift.mp4" poster="assets/img/rift-film.webp" muted loop playsinline preload="none" aria-label="Rolka o tym, jak pęknięcie w skale stało się logo rift" data-film></video><button class="film__btn" data-play="Odtwórz film" data-pause="Zatrzymaj film" aria-label="Odtwórz film"></button></div><img style="--ar:4/5" src="assets/img/rift-cap.webp" alt="rift — korek w kształcie kamienia" loading="lazy"><img style="--ar:4/5" src="assets/img/rift-shelf.webp" alt="rift — flakon na kamiennej półce" loading="lazy"></div>
+      <div class="row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="assets/img/rift-wet-stone.webp" alt="rift — flakon wet stone" loading="lazy"><img style="--ar:4/5" src="assets/img/rift-warm-rock.webp" alt="rift — flakon warm rock" loading="lazy"><img style="--ar:4/5" src="assets/img/rift-sea-wind.webp" alt="rift — flakon sea wind" loading="lazy"></div>
+      <div class="row"><img style="--ar:3/2" src="assets/img/rift-candles.webp" alt="rift — trzy świece: wet stone, warm rock i sea wind" loading="lazy"></div>
+      <div class="row"><img style="--ar:3/2" src="assets/img/rift-box.webp" alt="rift — pudełko rozrywane wzdłuż pęknięcia, w środku satynowa folia" loading="lazy"></div>
+      <div class="row m-scroll" style="--mw:840px"><img style="--ar:3/2" src="assets/img/rift-dieline.webp" alt="rift — siatka pudełka i etykiety" loading="lazy"></div>
+      <div class="row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="assets/img/rift-poster-warm-rock.webp" alt="rift — plakat warm rock" loading="lazy"><img style="--ar:4/5" src="assets/img/rift-poster-wet-stone.webp" alt="rift — plakat wet stone" loading="lazy"><img style="--ar:4/5" src="assets/img/rift-poster-sea-wind.webp" alt="rift — plakat sea wind" loading="lazy"></div>
+      <div class="row m-scroll" style="--mw:840px"><img style="--ar:3/2" src="assets/img/rift-system.webp" alt="rift — logo, kolory i typografia" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- 02 Polsup -->
+  <section class="project" id="polsup">
+    <div class="project__head rev">
       <div class="cover full"><img src="assets/img/polsup-whey.webp" alt="Polsup — opakowania odżywki Whey 2 kg" loading="lazy"></div>
       <div class="panel" style="--panel:#3c0a80;--ink:#ffa800">
         <div class="panel__meta"><span class="mark">Identyfikacja i opakowania</span><span>2026</span></div>
@@ -175,9 +205,9 @@
     </div>
   </section>
 
-  <!-- 02 Festiwal 54°N -->
+  <!-- 03 Festiwal 54°N -->
   <section class="project" id="festival-54n">
-    <div class="project__head rev">
+    <div class="project__head">
       <div class="cover" style="--cover:#ff7338"><img src="assets/img/54n.webp" alt="54°N — plakat festiwalu, format B1" loading="lazy"></div>
       <div class="panel" style="--panel:#1f2c3c;--ink:#efe7da">
         <div class="panel__meta"><span class="mark">Identyfikacja i pliki firmowe</span><span>2026</span></div>
@@ -195,9 +225,9 @@
     </div>
   </section>
 
-  <!-- 03 Kofeina -->
+  <!-- 04 Kofeina -->
   <section class="project" id="kofeina">
-    <div class="project__head">
+    <div class="project__head rev">
       <div class="cover full"><img src="assets/img/kof-shop.webp" alt="Kofeina — witryna kawiarni" loading="lazy"></div>
       <div class="panel" style="--panel:#efe7da;--ink:#100a0a">
         <div class="panel__meta"><span class="mark">Identyfikacja wizualna</span><span>2026</span></div>
@@ -217,9 +247,9 @@
     </div>
   </section>
 
-  <!-- 04 Royalty in Exile -->
+  <!-- 05 Royalty in Exile -->
   <section class="project" id="royalty-in-exile">
-    <div class="project__head rev">
+    <div class="project__head">
       <div class="cover"><img src="assets/img/dior.webp" alt="Royalty in Exile — plakat kampanii" loading="lazy"></div>
       <div class="panel" style="--panel:#151010;--ink:#efe7da">
         <div class="panel__meta"><span class="mark">Kampania i monografia</span><span>2026</span></div>
@@ -238,9 +268,9 @@
     </div>
   </section>
 
-  <!-- 05 Talent -->
+  <!-- 06 Talent -->
   <section class="project" id="talent">
-    <div class="project__head">
+    <div class="project__head rev">
       <div class="cover"><img src="assets/img/skm-2.webp" alt="Plakat „18 000 nieudanych zdjęć”" loading="lazy"></div>
       <div class="panel" style="--panel:#ff5a1f;--ink:#17151a">
         <div class="panel__meta"><span class="mark">Kampania społeczna</span><span>2026</span></div>
@@ -257,9 +287,9 @@
     </div>
   </section>
 
-  <!-- 06 LATE -->
+  <!-- 07 LATE -->
   <section class="project" id="late">
-    <div class="project__head rev">
+    <div class="project__head">
       <div class="cover" style="--cover:#8fb8de"><img src="assets/img/late-l.webp" alt="LATE — plakat L: litera jako łóżko, napis „lie down”" loading="lazy"></div>
       <div class="panel" style="--panel:#4a1019;--ink:#8fb8de">
         <div class="panel__meta"><span class="mark">Seria plakatów</span><span>2026</span></div>
@@ -276,9 +306,9 @@
     </div>
   </section>
 
-  <!-- 07 Plakaty -->
+  <!-- 08 Plakaty -->
   <section class="project" id="plakaty">
-    <div class="project__head">
+    <div class="project__head rev">
       <div class="cover"><img src="assets/img/bigi.webp" alt="Plakat Bigi’s One Night Only DJ Set — Birthday" loading="lazy"></div>
       <div class="panel" style="--panel:#c4161c;--ink:#efe7da">
         <div class="panel__meta"><span class="mark">Plakat</span><span>2026</span></div>
@@ -295,9 +325,9 @@
     </div>
   </section>
 
-  <!-- 08 Duolingo -->
+  <!-- 09 Duolingo -->
   <section class="project" id="duolingo">
-    <div class="project__head rev">
+    <div class="project__head">
       <div class="cover"><img src="assets/img/duo-1.webp" alt="Duolingo — post „Mistakes are proof that you are trying”" loading="lazy"></div>
       <div class="panel" style="--panel:#151010;--ink:#efe7da">
         <div class="panel__meta"><span class="mark">Social media</span><span>2026</span></div>
@@ -314,9 +344,9 @@
     </div>
   </section>
 
-  <!-- 09 When Art Meets Technology -->
+  <!-- 10 When Art Meets Technology -->
   <section class="project" id="wamt">
-    <div class="project__head">
+    <div class="project__head rev">
       <div class="cover" style="--cover:#fdbe30"><img src="assets/img/wam-1.webp" alt="When Art Meets Technology — slajd tytułowy" loading="lazy"></div>
       <div class="panel" style="--panel:#151010;--ink:#efe7da">
         <div class="panel__meta"><span class="mark">Prezentacja</span><span>2026</span></div>
@@ -374,6 +404,6 @@
   </div>
 </div>
 
-<script src="script.js?v=6"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>
