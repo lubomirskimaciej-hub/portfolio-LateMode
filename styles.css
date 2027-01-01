@@ -199,6 +199,10 @@ main, .footer { max-width: 1440px; margin: 0 auto; }
 .film__btn:hover, .film__btn:focus-visible { background: var(--red); }
 .film__btn::before { content: ""; width: 12px; height: 14px; background: var(--cream); clip-path: polygon(10% 0, 100% 50%, 10% 100%); }
 .film.playing .film__btn::before { clip-path: polygon(0 0, 33% 0, 33% 100%, 67% 100%, 67% 0, 100% 0, 100% 100%, 0 100%); }
+/* krótka pętla: przycisk widać dopiero po najechaniu, z klawiatury albo gdy stoi */
+.film--loop.playing .film__btn { opacity: 0; transition: opacity .2s var(--ease), background-color .2s var(--ease); }
+.film--loop.playing:hover .film__btn, .film--loop.playing .film__btn:focus-visible { opacity: 1; }
+@media (hover: none) { .film--loop.playing:hover .film__btn { opacity: 0; } }
 
 /* ===== Kontakt ===== */
 .contact {
