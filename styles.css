@@ -188,6 +188,11 @@ main, .footer { max-width: 1440px; margin: 0 auto; }
 .gallery { display: grid; gap: 14px; padding: 14px var(--m) 96px; }
 .row { display: grid; grid-template-columns: var(--cols, 1fr); gap: 14px; }
 .row img { width: 100%; aspect-ratio: var(--ar); object-fit: cover; height: auto; }
+/* rozdział w długim projekcie: tytuł i krótki opis między grafikami */
+.chapter { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: baseline; padding: 72px 0 26px; }
+.chapter h3, .chapter p { margin: 0; }
+.chapter h3 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(36px, 4.2vw, 60px); line-height: 1; }
+.chapter p { font-size: 16px; line-height: 1.55; max-width: 56ch; text-wrap: pretty; }
 
 /* film w galerii (bez dźwięku) */
 .film { position: relative; aspect-ratio: var(--ar); overflow: hidden; background: var(--bg-deep); }
@@ -371,6 +376,7 @@ main, .footer { max-width: 1440px; margin: 0 auto; }
 
   .gallery { gap: 10px; padding: 10px var(--m) 64px; }
   .row { gap: 10px; grid-template-columns: 1fr; }
+  .chapter { grid-template-columns: 1fr; gap: 12px; padding: 48px 0 16px; }
   .row.m-keep { grid-template-columns: var(--cols); }
   /* szeroka grafika: przewijanie palcem zamiast miniatury */
   .row.m-scroll { display: block; overflow-x: auto; margin-right: calc(-1 * var(--m)); padding-right: var(--m); scrollbar-width: none; }
