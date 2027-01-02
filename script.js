@@ -81,6 +81,51 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
 })();
 
+// Skrót projektu: „Zobacz całość” odsłania resztę prac w pierwotnej kolejności
+(() => {
+  document.querySelectorAll('.gallery__more button').forEach(btn => {
+    const gallery = btn.closest('.gallery');
+    btn.addEventListener('click', () => {
+      const open = gallery.classList.toggle('gallery--short') === false;
+      btn.textContent = open ? btn.dataset.less : btn.dataset.more;
+      btn.setAttribute('aria-expanded', open);
+      // po rozwinięciu czytamy od początku, po zwinięciu zostajemy przy przycisku
+      (open ? gallery : btn).scrollIntoView({ block: open ? 'start' : 'center', behavior: 'instant' });
+    });
+  });
+})();
+
+// Więcej prac: link do projektu (np. #polsup) od razu go otwiera
+(() => {
+  const openHash = () => {
+    const el = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (el && el.matches('details')) { el.open = true; el.scrollIntoView({ behavior: 'instant' }); }
+  };
+  window.addEventListener('hashchange', openHash);
+  openHash();
+})();
+
+// Wszystkie prace: karuzela pięciu projektów zamienia się w siatkę wszystkich
+(() => {
+  document.querySelectorAll('.works__all').forEach(btn => {
+    const works = btn.closest('.works');
+    btn.addEventListener('click', () => {
+      const all = works.classList.toggle('works--all');
+      works.querySelector('.w-sel').hidden = all;
+      works.querySelector('.w-all').hidden = !all;
+      btn.textContent = all ? btn.dataset.less : btn.dataset.more;
+      btn.setAttribute('aria-expanded', all);
+      works.querySelector('.carousel').scrollLeft = 0;
+      works.scrollIntoView({ behavior: 'instant' });
+      window.dispatchEvent(new Event('resize'));
+    });
+    works.querySelectorAll('.card--extra').forEach(card => card.addEventListener('click', () => {
+      const el = document.getElementById(card.hash.slice(1));
+      if (el) el.open = true;
+    }));
+  });
+})();
+
 // Film w galerii — gra bez dźwięku, gdy jest na ekranie
 (() => {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

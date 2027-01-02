@@ -3,15 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Maciej Lubomirski — Portfolio 2026 · Late Mode</title>
-  <meta name="description" content="Maciej Lubomirski — graphic designer based in Tricity, Poland. Posters, branding and social media. Work signed as Late Mode.">
-  <meta property="og:title" content="Maciej Lubomirski — Portfolio 2026">
-  <meta property="og:description" content="Posters, branding and social media with a distinct character.">
-  <meta property="og:image" content="https://latemode.pl/assets/img/bigi.webp">
+  <title>Maciej Lubomirski — Portfolio 2027 · Late Mode</title>
+  <meta name="description" content="Maciej Lubomirski — graphic designer based in Gdańsk, Poland. Posters, branding and social media. Work signed as Late Mode.">
+  <meta property="og:title" content="Maciej Lubomirski — Portfolio 2027">
+  <meta property="og:description" content="I make brands and posters. The best ideas show up late.">
+  <meta property="og:image" content="https://latemode.pl/assets/img/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content="https://latemode.pl/en/">
   <meta property="og:locale" content="en_GB">
-  <meta name="theme-color" content="#0d0a0a">
-  <link rel="icon" href="../assets/monogram-lm.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#b5dbf3">
+  <link rel="icon" href="../assets/ikona.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/archivo-narrow-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="alternate" hreflang="pl" href="https://latemode.pl/">
@@ -20,10 +23,11 @@
   <script>
     /* wybór języka: zapamiętany → przekieruj, brak → pokaż bramkę */
     (function () {
+      document.documentElement.classList.add('js');
       var d = document.documentElement, l = null, pl = d.lang === 'pl';
       try { l = localStorage.getItem('lm-lang'); } catch (e) {}
       /* kotwice sekcji mają różne nazwy w PL i EN */
-      var m = { '#o-mnie': '#about', '#prace': '#work', '#plakaty': '#posters', '#kontakt': '#contact' }, r = {}, k;
+      var m = { '#o-mnie': '#about', '#prace': '#work', '#plakaty': '#posters', '#kontakt': '#contact', '#wiecej': '#more' }, r = {}, k;
       for (k in m) r[m[k]] = k;
       window.lmHash = function (to) { var h = location.hash; return (to === 'en' ? m[h] : r[h]) || h; };
       if (l === 'en' && pl) { location.replace('en/' + lmHash('en')); return; }
@@ -32,13 +36,13 @@
     })();
   </script>
   <link rel="stylesheet" href="../fonts.css?v=5">
-  <link rel="stylesheet" href="../styles.css?v=24">
+  <link rel="stylesheet" href="../styles.css?v=28">
 </head>
 <body>
 
 <!-- Nawigacja -->
 <header class="nav" id="top">
-  <a class="nav__logo" href="#hero" aria-label="Late Mode — back to top"><img src="../assets/monogram-lm.svg" alt="LM monogram — Late Mode" width="47" height="30"></a>
+  <a class="nav__logo" href="#hero" aria-label="Late Mode — back to top"><span class="lm"></span></a>
   <nav class="nav__links" aria-label="Main">
     <a class="link" href="#work">Work</a>
     <a class="link" href="#about">About</a>
@@ -55,38 +59,361 @@
 <main>
   <!-- Hero -->
   <section class="hero" id="hero">
-    <img class="hero__glow" src="../assets/poswiata.svg" alt="" aria-hidden="true">
-    <img class="hero__mono" src="../assets/monogram-tlo.svg" alt="" aria-hidden="true">
-
-    <div class="grid4 hero__meta">
-      <div><p class="label cream mark mark--red">Graphic designer</p></div>
-      <div><p class="label">Based in</p><p class="label cream">Rumia, Tricity (PL)</p></div>
-      <div><p class="label">Focus</p><p class="label cream">Posters & branding</p></div>
-      <div class="right"><p class="label">Status</p><p class="label cream">Open to projects</p></div>
+    <div class="hero__top">
+      <p class="label cream mark mark--red">Graphic designer · Late Mode</p>
+      <p class="label cream hero__where"><span>Gdańsk · </span>open to projects</p>
     </div>
-
     <div class="hero__mid">
-      <p class="hero__lead">Posters, branding and social media with a distinct character.</p>
-      <ul class="hero__tags" aria-label="Specialties">
-        <li>Posters</li><li>Identity</li><li>Social media</li><li>Photography</li>
-      </ul>
-    </div>
-
-    <div class="hero__name">
-      <div class="hero__nameRow">
-        <p class="hero__first">Maciej</p>
-        <p class="label cream">Portfolio 2026</p>
+      <p class="hero__lead"><span class="l1">I make brands and posters.</span> <span class="l2">The best ideas show up <span class="nb"><span class="nie" aria-hidden="true">on&nbsp;time<span class="br br-skres" aria-hidden="true"></span></span> <span class="tak">late.</span></span></span></p>
+      <div class="hero__cta">
+        <a class="btn" href="#work">See the work</a>
+        <a class="btn btn--line" href="#contact">Get in touch</a>
+        <span class="br br-dol" aria-hidden="true"></span>
       </div>
-      <h1 class="hero__last">Lubomirski</h1>
     </div>
+    <h1 class="hero__name"><span class="vh">Maciej Lubomirski</span><span class="splot dk"><svg class="tyl" viewBox="0 0 1354 314" aria-hidden="true"><path transform="translate(0 311.0)" d="M0 0H105.1V-41.9H45.2V-307.6H0Z"/><path transform="translate(0 311.0)" d="M277.5 0H331.1Q354.5 0 370.5 -11Q386.5 -22 394.8 -41.6Q403.1 -61.3 403.1 -87.1Q403.1 -113.2 395.7 -133.2Q388.4 -153.2 371.7 -162.4Q388.2 -172.9 394 -189.4Q399.7 -205.9 399.7 -228.1Q399.7 -255.9 390.4 -273.5Q381.1 -291.1 364 -299.4Q347 -307.6 323.5 -307.6H277.5ZM322.7 -44.8V-139.4Q343.2 -139.4 349.7 -127.3Q356.2 -115.3 356.2 -92.1Q356.2 -69.3 349.7 -57Q343.2 -44.8 322.7 -44.8ZM322.7 -180.8V-262.8Q341.3 -262.8 348.8 -252.9Q356.2 -243 356.2 -222.2Q356.2 -201.7 349 -191.3Q341.7 -180.8 322.7 -180.8Z"/><path transform="translate(0 311.0)" d="M579.7 0H621.5V-206.3H624.1L625.7 -193.4L652.5 0H676L702.7 -193.4L704.4 -206.3H706.9V0H748.8V-307.6H691.4L666.7 -148.2L664.7 -131.8H663.8L661.7 -148.2L637 -307.6H579.7Z"/><path transform="translate(0 311.0)" d="M861 0H906.2V-129.7H914.1L939.6 0H984.8L954.1 -146.3Q967.1 -155.1 976.2 -174Q985.3 -193 985.3 -218.9Q985.3 -262.6 966 -285.1Q946.8 -307.6 906.2 -307.6H861ZM906.2 -171.6V-262.8Q925.2 -262.8 932.4 -251Q939.6 -239.2 939.6 -217.2Q939.6 -203.2 936.5 -193Q933.4 -182.7 926 -177.2Q918.7 -171.6 906.2 -171.6Z"/><path transform="translate(0 311.0)" d="M1151.8 0H1197V-108.8L1210 -140.2H1211.3L1241.4 0H1287.9L1241 -206.3L1282.4 -307.6H1236L1200.8 -205.1L1198.7 -200.1H1197V-307.6H1151.8Z"/></svg><span class="br br-maciej" aria-hidden="true"></span><svg class="przod" viewBox="0 0 1354 314" aria-hidden="true"><path transform="translate(0 311.0)" d="M183.7 3.3Q202.6 3.3 216.1 -5.4Q229.6 -14.2 236.8 -29.3Q244 -44.4 244 -63.2V-307.6H198.8V-63.2Q198.8 -54.2 195.5 -47.4Q192.1 -40.6 183.7 -40.6Q175.8 -40.6 172.2 -47.4Q168.7 -54.2 168.7 -63.2V-307.6H123.5V-63.2Q123.5 -44.4 130.6 -29.3Q137.7 -14.2 151.2 -5.4Q164.7 3.3 183.7 3.3Z"/><path transform="translate(0 311.0)" d="M488 3.3Q506.9 3.3 520.4 -5.4Q533.9 -14.2 541.1 -29.3Q548.3 -44.4 548.3 -63.2V-244.4Q548.3 -263.3 541.1 -278.3Q533.9 -293.4 520.4 -302.2Q506.9 -311 488 -311Q469.2 -311 455.7 -302.2Q442.2 -293.4 435 -278.4Q427.8 -263.5 427.8 -244.4V-63.2Q427.8 -44.4 435 -29.3Q442.2 -14.2 455.7 -5.4Q469.2 3.3 488 3.3ZM488 -40.6Q480.1 -40.6 476.5 -47.6Q473 -54.6 473 -63.2V-244.4Q473 -253 476.6 -260Q480.3 -267 488 -267Q496 -267 499.5 -260Q503.1 -253 503.1 -244.4V-63.2Q503.1 -54.6 499.7 -47.6Q496.4 -40.6 488 -40.6Z"/><path transform="translate(0 311.0)" d="M782.3 0H827.5V-307.6H782.3Z"/><path transform="translate(0 311.0)" d="M1064.8 3.3Q1081.5 3.3 1093.3 -2.5Q1105.2 -8.4 1112.8 -18.8Q1120.5 -29.3 1124 -43.4Q1127.6 -57.6 1127.6 -74.1Q1127.6 -100.2 1115.5 -121.8Q1103.5 -143.4 1084.5 -169.1Q1068.6 -190.9 1059.1 -207.2Q1049.7 -223.5 1049.7 -241.1Q1049.7 -254.7 1053.1 -262.1Q1056.4 -269.5 1065.2 -269.5Q1070.9 -269.5 1074.4 -265.6Q1078 -261.6 1079.9 -255.1Q1081.7 -248.6 1082.5 -240.8Q1083.2 -232.9 1083.2 -225.2L1127.6 -229.4Q1127.6 -247.6 1124.1 -262.5Q1120.7 -277.5 1113.2 -288.4Q1105.8 -299.3 1093.8 -305.1Q1081.7 -311 1064.4 -311Q1050.3 -311 1039.5 -305.5Q1028.6 -300.1 1020.9 -290.4Q1013.3 -280.6 1009.3 -267.6Q1005.4 -254.5 1005.4 -239Q1005.4 -219.3 1012.2 -201.3Q1019 -183.3 1031.2 -164.7Q1043.4 -146.1 1059.8 -124.3Q1069.4 -111.5 1076.3 -97.3Q1083.2 -83.1 1083.2 -69.9Q1083.2 -56.7 1079 -47.4Q1074.8 -38.1 1064.8 -38.1Q1058.7 -38.1 1054.8 -42.5Q1051 -46.9 1049 -54.3Q1047 -61.7 1046.3 -71Q1045.5 -80.4 1045.5 -90.4L1001.2 -86.2Q1001.2 -65.5 1004.2 -49Q1007.2 -32.4 1014.3 -20.7Q1021.5 -9 1033.8 -2.8Q1046.2 3.3 1064.8 3.3Z"/><path transform="translate(0 311.0)" d="M1308.8 0H1354V-307.6H1308.8Z"/></svg></span><span class="splot mb"><svg class="tyl" viewBox="0 0 1000 1013" aria-hidden="true"><path transform="translate(0 567.2)" d="M0 0H191.6V-76.3H82.4V-561.1H0Z"/><path transform="translate(0 567.2)" d="M506.1 0H603.8Q646.6 0 675.8 -20Q705 -40.1 720 -76Q735.1 -111.8 735.1 -158.8Q735.1 -206.5 721.8 -242.9Q708.4 -279.4 677.9 -296.2Q708 -315.3 718.5 -345.4Q729 -375.6 729 -416Q729 -466.8 712 -498.9Q695 -530.9 663.9 -546Q632.8 -561.1 590.1 -561.1H506.1ZM588.5 -81.7V-254.2Q626 -254.2 637.8 -232.3Q649.6 -210.3 649.6 -167.9Q649.6 -126.3 637.8 -104Q626 -81.7 588.5 -81.7ZM588.5 -329.8V-479.4Q622.5 -479.4 636.1 -461.3Q649.6 -443.1 649.6 -405.3Q649.6 -367.9 636.5 -348.9Q623.3 -329.8 588.5 -329.8Z"/><path transform="translate(0 1008.9)" d="M0 0H54.1V-266.5H57.3L59.5 -249.7L94.1 0H124.3L158.9 -249.7L161.1 -266.5H164.3V0H218.4V-397.3H144.3L112.4 -191.4L109.7 -170.3H108.6L105.9 -191.4L74.1 -397.3H0Z"/><path transform="translate(0 1008.9)" d="M363.2 0H421.6V-167.6H431.9L464.9 0H523.2L483.5 -188.9Q500.3 -200.3 512 -224.7Q523.8 -249.2 523.8 -282.7Q523.8 -339.2 498.9 -368.2Q474.1 -397.3 421.6 -397.3H363.2ZM421.6 -221.6V-339.5Q446.2 -339.5 455.5 -324.2Q464.9 -308.9 464.9 -280.5Q464.9 -262.4 460.8 -249.2Q456.8 -235.9 447.3 -228.8Q437.8 -221.6 421.6 -221.6Z"/><path transform="translate(0 1008.9)" d="M738.9 0H797.3V-140.5L814.1 -181.1H815.7L854.6 0H914.6L854.1 -266.5L907.6 -397.3H847.6L802.2 -264.9L799.5 -258.4H797.3V-397.3H738.9Z"/></svg><span class="br br-maciej" aria-hidden="true"></span><svg class="przod" viewBox="0 0 1000 1013" aria-hidden="true"><path transform="translate(0 567.2)" d="M335.1 6.1Q369.5 6.1 394.1 -9.9Q418.7 -26 431.9 -53.4Q445 -80.9 445 -115.3V-561.1H362.6V-115.3Q362.6 -98.9 356.5 -86.5Q350.4 -74 335.1 -74Q320.6 -74 314.1 -86.5Q307.6 -98.9 307.6 -115.3V-561.1H225.2V-115.3Q225.2 -80.9 238.2 -53.4Q251.1 -26 275.8 -9.9Q300.4 6.1 335.1 6.1Z"/><path transform="translate(0 567.2)" d="M890.1 6.1Q924.4 6.1 949 -9.9Q973.7 -26 986.8 -53.4Q1000 -80.9 1000 -115.3V-445.8Q1000 -480.2 986.8 -507.6Q973.7 -535.1 949 -551.1Q924.4 -567.2 890.1 -567.2Q855.7 -567.2 831.1 -551.1Q806.5 -535.1 793.3 -507.8Q780.2 -480.5 780.2 -445.8V-115.3Q780.2 -80.9 793.3 -53.4Q806.5 -26 831.1 -9.9Q855.7 6.1 890.1 6.1ZM890.1 -74Q875.6 -74 869.1 -86.8Q862.6 -99.6 862.6 -115.3V-445.8Q862.6 -461.5 869.3 -474.2Q876 -487 890.1 -487Q904.6 -487 911.1 -474.2Q917.6 -461.5 917.6 -445.8V-115.3Q917.6 -99.6 911.5 -86.8Q905.3 -74 890.1 -74Z"/><path transform="translate(0 1008.9)" d="M261.6 0H320V-397.3H261.6Z"/><path transform="translate(0 1008.9)" d="M626.5 4.3Q648.1 4.3 663.4 -3.2Q678.6 -10.8 688.5 -24.3Q698.4 -37.8 703 -56.1Q707.6 -74.3 707.6 -95.7Q707.6 -129.5 692 -157.3Q676.5 -185.1 651.9 -218.4Q631.4 -246.5 619.2 -267.6Q607 -288.6 607 -311.4Q607 -328.9 611.4 -338.5Q615.7 -348.1 627 -348.1Q634.3 -348.1 638.9 -343Q643.5 -337.8 645.9 -329.5Q648.4 -321.1 649.3 -310.9Q650.3 -300.8 650.3 -290.8L707.6 -296.2Q707.6 -319.7 703.1 -339.1Q698.6 -358.4 689.1 -372.4Q679.5 -386.5 663.9 -394.1Q648.4 -401.6 625.9 -401.6Q607.8 -401.6 593.8 -394.6Q579.7 -387.6 569.9 -375Q560 -362.4 554.9 -345.5Q549.7 -328.6 549.7 -308.6Q549.7 -283.2 558.5 -260Q567.3 -236.8 583.1 -212.7Q598.9 -188.6 620 -160.5Q632.4 -144.1 641.4 -125.7Q650.3 -107.3 650.3 -90.3Q650.3 -73.2 644.9 -61.2Q639.5 -49.2 626.5 -49.2Q618.6 -49.2 613.6 -54.9Q608.6 -60.5 606.1 -70.1Q603.5 -79.7 602.6 -91.8Q601.6 -103.8 601.6 -116.8L544.3 -111.4Q544.3 -84.6 548.2 -63.2Q552.2 -41.9 561.4 -26.8Q570.5 -11.6 586.5 -3.6Q602.4 4.3 626.5 4.3Z"/><path transform="translate(0 1008.9)" d="M941.6 0H1000V-397.3H941.6Z"/></svg></span></h1>
+  </section>
+
+  <!-- Wybrane prace -->
+  <section class="works" id="work">
+    <h2 class="works__head" aria-live="polite"><span class="w-sel"><span class="vh">5 </span><span class="br br-n5" aria-hidden="true"></span><span>selected projects</span></span><span class="w-all" hidden><span class="vh">11 </span><span class="br br-n1" aria-hidden="true"></span><span class="br br-n1" aria-hidden="true"></span><span>projects</span></span></h2>
+    <div class="carousel" data-carousel>
+      <a class="card" href="#gaggle">
+        <div class="card__img"><img src="../assets/img/gaggle-mint.webp" alt="" loading="lazy"></div>
+        <p class="card__title">Gaggle</p><p class="card__count">Soap brand</p>
+      </a>
+      <a class="card" href="#rift">
+        <div class="card__img"><img src="../assets/img/rift-warm-rock.webp" alt="" loading="lazy"></div>
+        <p class="card__title">rift</p><p class="card__count">Home scent brand</p>
+      </a>
+      <a class="card" href="#festival-54n">
+        <div class="card__img"><img src="../assets/img/54n.webp" alt="" loading="lazy"></div>
+        <p class="card__title">54°N</p><p class="card__count">Festival in Gdańsk</p>
+      </a>
+      <a class="card" href="#late">
+        <div class="card__img"><img src="../assets/img/late-l.webp" alt="" loading="lazy"></div>
+        <p class="card__title">LATE</p><p class="card__count">Poster series</p>
+      </a>
+      <a class="card" href="#posters">
+        <div class="card__img"><img src="../assets/img/5min.webp" alt="" loading="lazy"></div>
+        <p class="card__title">Posters</p><p class="card__count">5 min., 20:27 and more</p>
+      </a>
+      <a class="card card--extra" href="#polsup">
+        <div class="card__img"><img src="../assets/img/polsup-whey.webp" alt="" loading="lazy"></div>
+        <p class="card__title">Polsup</p><p class="card__count">Identity &amp; packaging</p>
+      </a>
+      <a class="card card--extra" href="#kofeina">
+        <div class="card__img"><img src="../assets/img/kof-shop.webp" alt="" loading="lazy"></div>
+        <p class="card__title">Kofeina</p><p class="card__count">Visual identity</p>
+      </a>
+      <a class="card card--extra" href="#royalty-in-exile">
+        <div class="card__img"><img src="../assets/img/dior.webp" alt="" loading="lazy"></div>
+        <p class="card__title">Royalty in Exile</p><p class="card__count">Campaign & monograph</p>
+      </a>
+      <a class="card card--extra" href="#duolingo">
+        <div class="card__img"><img src="../assets/img/duo-1.webp" alt="" loading="lazy"></div>
+        <p class="card__title">Duolingo</p><p class="card__count">Social media</p>
+      </a>
+      <a class="card card--extra" href="#wamt">
+        <div class="card__img"><img src="../assets/img/wam-1.webp" alt="" loading="lazy"></div>
+        <p class="card__title">When Art Meets Technology</p><p class="card__count">Presentation</p>
+      </a>
+      <a class="card card--extra" href="#talent">
+        <div class="card__img"><img src="../assets/img/skm-2.webp" alt="" loading="lazy"></div>
+        <p class="card__title">Talent Can’t Be Generated</p><p class="card__count">Social campaign</p>
+      </a>
+    </div>
+    <div class="works__arrows">
+      <button class="btn btn--line works__all" type="button" aria-expanded="false" data-more="All work" data-less="Selected only">All work</button>
+      <button class="arrow" data-dir="-1" aria-label="Previous project">←</button>
+      <button class="arrow" data-dir="1" aria-label="Next project">→</button>
+    </div>
+  </section>
+
+  <!-- 01 gaggle -->
+  <section class="project" id="gaggle">
+    <div class="project__head">
+      <div class="cover full tall"><img src="../assets/img/gaggle-cover.webp" alt="Gaggle — three boxes stacked in a tower and a pond mint bar snapped into four" loading="lazy"></div>
+      <div class="panel" style="--panel:#11402f;--ink:#f7c9d8"><span class="br br-n1 num" aria-hidden="true"></span>
+        <div class="panel__meta"><span class="mark">Identity &amp; packaging</span><span>2027</span></div>
+        <h2 class="panel__title">Gaggle</h2>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>The soap was meant to snap into four, so the mark had to be built from four as well.</dd><dt>Idea</dt><dd>Four geese locking necks into a square, because a gaggle is a group of geese.</dd><dt>Outcome</dt><dd>A mark pressed into the bar, a custom typeface and a box wrapped by one goose that ends up catching its own tail.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Naming, logo, typeface, packaging, posters, print, animation, reel</dd><dt>Tools</dt><dd>Figma, Blender, AI-assisted editing</dd></dl>
+        </div>
+        <p class="panel__note">Concept project. The brand and products are fictional.</p>
+      </div>
+    </div>
+    <div class="gallery gallery--short">
+      <div class="row"><div class="film film--loop" style="--ar:1600/760"><video src="../assets/video/gaggle-logo.mp4" poster="../assets/img/gaggle-logo.webp" muted loop playsinline preload="none" aria-label="Gaggle — logotype, the letter l is a goose that stretches its neck and honks" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div></div>
+      <div class="chapter"><h3>The idea</h3><p class="x">The soap was meant to snap into four, so the mark had to be built from four as well. A gaggle is a group of geese, so four of them lock necks. This is how the mark and the wordmark changed from the first sketch to the final version.</p><p class="only-short">How the mark and the wordmark changed from the first sketch to the final version.</p></div>
+      <div class="row m-swipe solo" style="--cols:.8fr 1.6fr"><img class="x" style="--ar:4/5" src="../assets/img/gaggle-sketch.webp" alt="Gaggle — sketch of the gaggle mark, four geese and a ready-made font" loading="lazy"><img style="--ar:16/10;flex-basis:152vw;max-width:none" src="../assets/img/gaggle-evolution.webp" alt="Gaggle — first sketch, version 1 and version 2 of the mark and wordmark" loading="lazy"></div>
+      <div class="chapter"><h3>The mark</h3><p>Everything is measured in the width of one neck. I draw one goose, turn it three times by 90 degrees and cut each gap along the curve of the goose in front.</p></div>
+      <div class="row m-scroll" style="--mw:840px"><img style="--ar:16/10" src="../assets/img/gaggle-mark-grid.webp" alt="Gaggle — construction of the mark: circles, guides and proportions measured in neck widths" loading="lazy"></div>
+      <div class="x row m-scroll" style="--mw:760px"><img style="--ar:16/5" src="../assets/img/gaggle-mark-steps.webp" alt="Gaggle — one goose turned four times by 90 degrees" loading="lazy"></div>
+      <div class="x chapter"><h3>The wordmark</h3><p>The letters share one stroke width and the same two circles in every bowl. The tails of the g’s hook into each other, and the l stretches its neck above the rest.</p></div>
+      <div class="x row m-scroll" style="--mw:840px"><img style="--ar:5/3" src="../assets/img/gaggle-word-grid.webp" alt="Gaggle — construction of the wordmark: stroke axis, corner circles and type lines" loading="lazy"></div>
+      <div class="x chapter"><h3>The rules</h3><p>How much room the logo needs, what happens to it at 16 pixels and which backgrounds it can stand on.</p></div>
+      <div class="x row" style="--cols:1fr 1fr"><img style="--ar:1/1" src="../assets/img/gaggle-clear.webp" alt="Gaggle — clear space of the logo, one letter a on every side" loading="lazy"><img style="--ar:1/1" src="../assets/img/gaggle-sizes.webp" alt="Gaggle — the mark at small sizes, from 64 to 16 pixels" loading="lazy"></div>
+      <div class="x row"><img style="--ar:16/10" src="../assets/img/gaggle-versions.webp" alt="Gaggle — six colour versions of the logo" loading="lazy"></div>
+      <div class="chapter"><h3>Colour and type</h3><p class="x">Green and pink lead the brand, lilac and blue belong to the scents, and red only goes on beaks and feet. Gaggle Display does the talking, Familjen Grotesk fills in the rest.</p><p class="only-short">Green and pink lead the brand, lilac and blue belong to the scents, and red only goes on beaks and feet.</p></div>
+      <div class="row m-scroll" style="--mw:840px"><img style="--ar:16/9" src="../assets/img/gaggle-roles.webp" alt="Gaggle — brand colours, their roles and the sets for three scents" loading="lazy"></div>
+      <div class="x row m-scroll" style="--mw:840px"><img style="--ar:16/10" src="../assets/img/gaggle-type.webp" alt="Gaggle — typography: Gaggle Display and Familjen Grotesk" loading="lazy"></div>
+      <div class="x row" style="--cols:1fr 1fr"><img style="--ar:4/5" src="../assets/img/gaggle-font.webp?v=2" alt="Gaggle — Gaggle Display typeface" loading="lazy"><div class="film film--loop" style="--ar:4/5"><video src="../assets/video/gaggle-pattern.mp4" poster="../assets/img/gaggle-pattern.webp" muted loop playsinline preload="none" aria-label="Gaggle — goose pattern" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div></div>
+      <div class="chapter"><h3>Packaging</h3><p>One goose runs across every side of the box and catches its own tail. The mark is pressed into the bar, and the colour of the bar depends on the scent.</p></div>
+      <div class="row m-scroll" style="--mw:840px"><img style="--ar:89/66" src="../assets/img/gaggle-dieline.webp" alt="Gaggle — pond mint dieline, one goose across every side" loading="lazy"></div>
+      <div class="x row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/gaggle-mint.webp" alt="Gaggle — pond mint box and bar" loading="lazy"><img style="--ar:4/5" src="../assets/img/gaggle-lilac.webp" alt="Gaggle — back of the wet lilac box and its bar" loading="lazy"><img style="--ar:4/5" src="../assets/img/gaggle-cold.webp" alt="Gaggle — cold water box and a bar snapped into four" loading="lazy"></div>
+      <div class="x row"><div class="film film--loop" style="--ar:1440/760"><video src="../assets/video/gaggle-snap.mp4" poster="../assets/img/gaggle-snap.webp" muted loop playsinline preload="none" aria-label="Gaggle — three soap bars snap into four and close again" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div></div>
+      <div class="row"><img style="--ar:3/2" src="../assets/img/gaggle-range.webp" alt="Gaggle — three boxes and three soap bars" loading="lazy"></div>
+      <div class="chapter"><h3>In use</h3><p class="x">The same necks carry the posters, the tissue paper, the tape and the motion.</p><p class="only-short">The same necks carry the tissue paper, the tape, the business card and the sticker.</p></div>
+      <div class="x row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/gaggle-poster-pond.webp" alt="Gaggle — pond mint poster, four geese of different heights" loading="lazy"><img style="--ar:4/5" src="../assets/img/gaggle-poster-lilac.webp" alt="Gaggle — wet lilac poster, a goose neck tied in a loop" loading="lazy"><img style="--ar:4/5" src="../assets/img/gaggle-poster-cold.webp" alt="Gaggle — cold water poster, a close-up of the mark" loading="lazy"></div>
+      <div class="row m-scroll" style="--mw:760px"><img style="--ar:16/10" src="../assets/img/gaggle-print.webp" alt="Gaggle — tissue paper, business card, tape, sticker and care card" loading="lazy"></div>
+      <div class="x row m-2-first" style="--cols:.5625fr .8fr .8fr"><div class="film" style="--ar:9/16"><video src="../assets/video/gaggle-reel.mp4" poster="../assets/img/gaggle-reel.webp" muted loop playsinline preload="none" aria-label="Reel: a flat dieline fills with artwork and folds into a Gaggle box" data-film></video><button class="film__btn" data-play="Play the film" data-pause="Pause the film" aria-label="Play the film"></button></div><div class="film film--loop" style="--ar:4/5"><video src="../assets/video/gaggle-mark.mp4" poster="../assets/img/gaggle-mark.webp" muted loop playsinline preload="none" aria-label="Gaggle — four geese locking into the mark" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div><div class="film film--loop" style="--ar:4/5"><video src="../assets/video/gaggle-scents.mp4" poster="../assets/img/gaggle-scents.webp" muted loop playsinline preload="none" aria-label="Gaggle — three scents: pond mint, wet lilac and cold water" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div></div>
+      <div class="gallery__more"><button class="btn btn--line" type="button" aria-expanded="false" data-more="See the full identity · 27 works" data-less="Show less">See the full identity · 27 works</button></div>
+    </div>
+  </section>
+
+  <!-- 02 rift -->
+  <section class="project" id="rift">
+    <div class="project__head rev">
+      <div class="cover full tall"><img src="../assets/img/rift-cover.webp" alt="rift — warm rock bottle on a wet rock" loading="lazy"></div>
+      <div class="panel" style="--panel:#1f2226;--ink:#eef2f4"><span class="br br-n2 num" aria-hidden="true"></span>
+        <div class="panel__meta"><span class="mark">Identity &amp; packaging</span><span>2026</span></div>
+        <h2 class="panel__title">rift</h2>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>You can’t see a scent, so the brand needed something you can see and touch.</dd><dt>Idea</dt><dd>A crack in a photographed rock became the letter “i”, and the pebble next to it became the dot.</dd><dt>Outcome</dt><dd>A logo, a bottle with a stone-like cap, candles and a box that tears open along the same line.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Name, logo, bottle, candles, packaging, posters, reel</dd><dt>Tools</dt><dd>Figma, Blender, AI</dd></dl>
+        </div>
+        <p class="panel__note">Concept project. The brand and products are fictional.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="chapter"><h3>The mark</h3><p>A photo of a rock, the traced crack, a turn upright, and the “i” in the name is done.</p></div>
+      <div class="row m-2" style="--cols:repeat(4,1fr)"><img style="--ar:3/8" src="../assets/img/rift-logo-1.webp" alt="rift — photo of the rock with the crack" loading="lazy"><img style="--ar:3/8" src="../assets/img/rift-logo-2.webp" alt="rift — the crack and the pebble traced" loading="lazy"><img style="--ar:3/8" src="../assets/img/rift-logo-3.webp" alt="rift — the crack turned upright" loading="lazy"><img style="--ar:3/8" src="../assets/img/rift-logo-4.webp" alt="rift — final logo with the crack as the letter i" loading="lazy"></div>
+      <div class="chapter"><h3>Bottle and candles</h3><p>The cap looks like the stone in the photo, and each of the three scents has its own colour.</p></div>
+      <div class="row m-2-first" style="--cols:.5625fr .8fr .8fr"><div class="film" style="--ar:9/16"><video src="../assets/video/rift.mp4" poster="../assets/img/rift-film.webp" muted loop playsinline preload="none" aria-label="Reel showing how a crack in a rock became the rift logo" data-film></video><button class="film__btn" data-play="Play the film" data-pause="Pause the film" aria-label="Play the film"></button></div><img style="--ar:4/5" src="../assets/img/rift-cap.webp" alt="rift — stone-shaped cap" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-shelf.webp" alt="rift — bottle on a stone shelf" loading="lazy"></div>
+      <div class="row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/rift-wet-stone.webp" alt="rift — bottle, wet stone" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-warm-rock.webp" alt="rift — bottle, warm rock" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-sea-wind.webp" alt="rift — bottle, sea wind" loading="lazy"></div>
+      <div class="row"><img style="--ar:3/2" src="../assets/img/rift-candles.webp" alt="rift — three candles: wet stone, warm rock and sea wind" loading="lazy"></div>
+      <div class="chapter"><h3>The box</h3><p>It tears open along the same crack that is in the logo. Satin foil is waiting inside.</p></div>
+      <div class="row"><img style="--ar:3/2" src="../assets/img/rift-box.webp" alt="rift — box that tears along the crack, satin foil inside" loading="lazy"></div>
+      <div class="row m-scroll" style="--mw:840px"><img style="--ar:3/2" src="../assets/img/rift-dieline.webp" alt="rift — box dieline and labels" loading="lazy"></div>
+      <div class="chapter"><h3>Posters</h3><p>Only the logo is sharp. The bottle is barely there, just like a scent.</p></div>
+      <div class="row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/rift-poster-warm-rock.webp" alt="rift — poster, warm rock" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-poster-wet-stone.webp" alt="rift — poster, wet stone" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-poster-sea-wind.webp" alt="rift — poster, sea wind" loading="lazy"></div>
+      <div class="chapter"><h3>Colour and type</h3><p>Every colour comes from one photo of the rock.</p></div>
+      <div class="row m-scroll" style="--mw:840px"><img style="--ar:3/2" src="../assets/img/rift-system.webp" alt="rift — logo, colours and typography" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- 03 festival-54n -->
+  <section class="project" id="festival-54n">
+    <div class="project__head">
+      <div class="cover" style="--cover:#ff7338"><img src="../assets/img/54n.webp" alt="54°N — festival poster, B1 format" loading="lazy"></div>
+      <div class="panel" style="--panel:#1f2c3c;--ink:#efe7da"><span class="br br-n3 num" aria-hidden="true"></span>
+        <div class="panel__meta"><span class="mark">Identity &amp; stationery</span><span>2026</span></div>
+        <h2 class="panel__title">54°N</h2>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>A festival in Gdańsk had to be recognisable from the poster down to the envelope.</dd><dt>Idea</dt><dd>The city’s latitude, 54°21′N, is both the name and the motif.</dd><dt>Outcome</dt><dd>A logo in two versions, a B1 poster, and a print-ready letterhead, envelope and business cards.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Logo, B1 poster, A4 letterhead, DL envelope, business cards</dd><dt>Print</dt><dd>CMYK, 3 mm bleed</dd></dl>
+        </div>
+        <p class="panel__note">Student project. The festival and line-up are fictional.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="chapter"><h3>Stationery</h3><p>The letterhead, envelope and business cards stick to the two colours of the poster: orange and navy.</p></div>
+      <div class="row" style="--cols:1fr"><img style="--ar:3/2" src="../assets/img/54n-zestaw.webp" alt="54°N A4 letterhead, DL envelope and business cards — stationery mockup" loading="lazy"></div>
+      <div class="chapter"><h3>Logo and business cards</h3><p>The logo works in both colour versions, and the cards come in two formats.</p></div>
+      <div class="row m-2x" style="--cols:1fr 1fr 1.5fr 1.5fr"><img style="--ar:1/1" src="../assets/img/54n-logo-1.webp" alt="54°N logo — navy on orange" loading="lazy"><img style="--ar:1/1" src="../assets/img/54n-logo-2.webp" alt="54°N logo — orange on navy" loading="lazy"><img style="--ar:3/2" src="../assets/img/54n-wiz-85.webp?v=2" alt="54°N — 85×55 mm business cards, front and back" loading="lazy"><img style="--ar:3/2" src="../assets/img/54n-wiz-90.webp?v=2" alt="54°N — 90×50 mm business cards, front and back" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- 04 late -->
+  <section class="project" id="late">
+    <div class="project__head rev">
+      <div class="cover" style="--cover:#8fb8de"><img src="../assets/img/late-l.webp" alt="LATE — L poster: the letter as a bed, with the words “lie down”" loading="lazy"></div>
+      <div class="panel" style="--panel:#4a1019;--ink:#8fb8de"><span class="br br-n4 num" aria-hidden="true"></span>
+        <div class="panel__meta"><span class="mark">Poster series</span><span>2026</span></div>
+        <h2 class="panel__title">LATE</h2>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>A sleepless night is hard to tell without photos or a long text.</dd><dt>Idea</dt><dd>Every letter plays a part: L is a bed, A can’t fall asleep, T is a neighbour’s nail, and in E everyone is asleep except one.</dd><dt>Outcome</dt><dd>Four posters that together spell LATE.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Concept, typography, poster series</dd><dt>Tools</dt><dd>Figma</dd></dl>
+        </div>
+        <p class="panel__note">Self-initiated project.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="row" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/late-a.webp" alt="LATE — A poster: a letter that can’t sleep, with the words “wide awake”" loading="lazy"><img style="--ar:4/5" src="../assets/img/late-t.webp" alt="LATE — T poster: the letter as a nail, with a repeated “tap”" loading="lazy"><img style="--ar:4/5" src="../assets/img/late-e.webp" alt="LATE — E poster: rows of sleeping letters, one with its eye open" loading="lazy"></div>
+    </div>
+  </section>
+
+  <!-- 05 posters -->
+  <section class="project" id="posters">
+    <div class="project__head">
+      <div class="cover" style="--cover:#ff3d8f"><img src="../assets/img/5min.webp" alt="“Be there in 5 min.” poster — a huge pink five blurs from 19:00 to 21:40" loading="lazy"></div>
+      <div class="panel" style="--panel:var(--red);--ink:var(--on-red)"><span class="br br-n5 num" aria-hidden="true"></span>
+        <div class="panel__meta"><span class="mark">Posters</span><span>2026–2027</span></div>
+        <h2 class="panel__title">Posters</h2>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>A poster has one second to make someone recognise themselves in it.</dd><dt>Idea</dt><dd>The “5 min.” excuse blurs from 19:00 to 21:40, and 20:27 is a year and an hour at once, painted on cardboard.</dd><dt>Outcome</dt><dd>Two new posters about being late, next to earlier event and personal ones.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Personal work, event posters, ad concept</dd><dt>Tools</dt><dd>Figma, Photoshop, paint, AI (mockups)</dd></dl>
+        </div>
+      </div>
+    </div>
+    <div class="gallery gallery--short">
+      <div class="chapter"><h3>5 min.</h3><p>The same excuse at 19:00, 19:10 and 21:40. The later it gets, the harder it is to believe.</p></div>
+      <div class="row" style="--cols:1fr 1fr"><img style="--ar:4/5" src="../assets/img/5min-studio.webp" alt="“5 min.” poster held up in a room full of audio gear" loading="lazy"><img style="--ar:4/5" src="../assets/img/5min-schody.webp" alt="“5 min.” poster in a black frame, on a staircase" loading="lazy"></div>
+      <div class="chapter"><h3>20:27</h3><p>New Year’s wishes for 2027 that are meant to arrive 20 hours and 27 minutes late.</p></div>
+      <div class="row" style="--cols:1fr 1fr"><img style="--ar:4/5" src="../assets/img/2027.webp" alt="20:27 poster — numbers painted on cardboard, “Sorry, 20 hours and 27 minutes late.”" loading="lazy"><img style="--ar:4/5" src="../assets/img/2027-karton.webp" alt="20:27 — photo of the painted cardboard" loading="lazy"></div>
+      <div class="chapter"><h3>Earlier</h3><p>Portrait, blur and hand lettering. The poster for Bigi’s DJ set is the first one signed with the Late Mode monogram.</p></div>
+      <div class="row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:328/464" src="../assets/img/bigi.webp" alt="Poster Bigi’s One Night Only DJ Set — Birthday" loading="lazy"><img style="--ar:328/464" src="../assets/img/col.webp" alt="City of Lights poster" loading="lazy"><img style="--ar:328/464" src="../assets/img/kendrick.webp" alt="Kendrick Lamar poster" loading="lazy"></div>
+      <div class="x row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:328/464" src="../assets/img/kanye.webp" alt="Kanye West poster" loading="lazy"><img style="--ar:328/464" src="../assets/img/drake.webp" alt="Drake poster" loading="lazy"><img style="--ar:328/464" src="../assets/img/jcole.webp" alt="J. Cole poster" loading="lazy"></div>
+      <div class="x row" style="--cols:1fr 1fr"><img style="--ar:577/502" src="../assets/img/away-m.webp" alt="Away poster — mockup" loading="lazy"><img style="--ar:577/502" src="../assets/img/col-m.webp" alt="City of Lights poster — mockup" loading="lazy"></div>
+      <div class="gallery__more"><button class="btn btn--line" type="button" aria-expanded="false" data-more="See all posters" data-less="Show less">See all posters</button></div>
+    </div>
+  </section>
+
+  <!-- More work -->
+  <section class="more" id="more">
+    <div class="more__head"><h2>More work</h2><p>Earlier and student projects. Click to open.</p></div>
+    <details class="work" id="polsup">
+      <summary><img src="../assets/img/polsup-whey.webp" alt="" loading="lazy"><span class="work__title">Polsup</span><span class="work__kind">Identity &amp; packaging</span><span class="work__year">2026</span><span class="work__plus" aria-hidden="true"></span></summary>
+  <div class="project">
+    <div class="project__head">
+      <div class="cover full"><img src="../assets/img/polsup-whey.webp" alt="Polsup — Whey 2 kg packaging" loading="lazy"></div>
+      <div class="panel" style="--panel:#3c0a80;--ink:#ffa800">
+        <div class="panel__meta"><span class="mark">Identity &amp; packaging</span><span>2026</span></div>
+        <h3 class="panel__title">Polsup</h3>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>Supplements differ in contents and dose, yet are easy to mix up on a shelf.</dd><dt>Idea</dt><dd>A letter P built from a hexagon, like the one in a chemical formula. The same shape holds the weight or the dose.</dd><dt>Outcome</dt><dd>A packaging range where a pair of colours tells you what’s inside, plus an online shop.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Logo, packaging, labels, colour system, online shop</dd><dt>Tools</dt><dd>Figma, Photoshop</dd></dl>
+        </div>
+        <p class="panel__note">Concept project. The brand and products are fictional.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="row" style="--cols:1fr 1fr"><img style="--ar:4/3" src="../assets/img/polsup-caffeine.webp" alt="Polsup — Caffeine 200 mg jar" loading="lazy"><img style="--ar:4/3" src="../assets/img/polsup-chips.webp" alt="Polsup — Chips 80 g bag" loading="lazy"></div>
+      <div class="row"><img style="--ar:1800/760" src="../assets/img/polsup-logo.webp" alt="Polsup — logotype" loading="lazy"></div>
+      <div class="row m-2-last" style="--cols:1fr 1fr 1fr"><img style="--ar:1/1" src="../assets/img/polsup-construction.webp" alt="Polsup — mark construction on a 30° grid" loading="lazy"><img style="--ar:1/1" src="../assets/img/polsup-monogram.webp" alt="Polsup — P monogram" loading="lazy"><img style="--ar:1/1" src="../assets/img/polsup-pattern.webp" alt="Polsup — pattern made from the mark" loading="lazy"></div>
+      <div class="row m-scroll"><img style="--ar:2310/621" src="../assets/img/polsup-labels.webp" alt="Polsup — seven labels, each in its own colour pair" loading="lazy"></div>
+      <div class="row" style="--cols:1fr 1fr"><img style="--ar:4/3" src="../assets/img/polsup-chips-front.webp" alt="Polsup — Chips bag, front" loading="lazy"><img style="--ar:4/3" src="../assets/img/polsup-chips-back.webp" alt="Polsup — Chips bag, back with ingredients and nutrition facts" loading="lazy"></div>
+      <div class="row"><img style="--ar:1800/1003" src="../assets/img/polsup-shop.webp" alt="Polsup — online shop, desktop and mobile" loading="lazy"></div>
+    </div>
+  </div>
+    </details>
+    <details class="work" id="kofeina">
+      <summary><img src="../assets/img/kof-shop.webp" alt="" loading="lazy"><span class="work__title">Kofeina</span><span class="work__kind">Visual identity</span><span class="work__year">2026</span><span class="work__plus" aria-hidden="true"></span></summary>
+  <div class="project">
+    <div class="project__head">
+      <div class="cover full"><img src="../assets/img/kof-shop.webp" alt="Kofeina — café storefront" loading="lazy"></div>
+      <div class="panel" style="--panel:#efe7da;--ink:#100a0a">
+        <div class="panel__meta"><span class="mark">Visual identity</span><span>2026</span></div>
+        <h3 class="panel__title">Kofeina</h3>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>The café’s name is Polish for caffeine, so the mark needed energy too.</dd><dt>Idea</dt><dd>A cup combined with a lightning bolt, and the tagline “The energy you need”.</dd><dt>Outcome</dt><dd>A logo built from simple shapes, a pattern, mugs, a storefront and signage.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Logo, tagline, pattern, mockups</dd><dt>Tools</dt><dd>Figma, Photoshop</dd></dl>
+        </div>
+        <p class="panel__note">Concept project. The café is fictional.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="row" style="--cols:1fr 1fr 1fr"><img style="--ar:442/314" src="../assets/img/kof-logo.webp" alt="Kofeina — logo" loading="lazy"><img style="--ar:442/314" src="../assets/img/kof-brand.webp" alt="Kofeina — logotype with tagline" loading="lazy"><img style="--ar:442/314" src="../assets/img/kof-pattern.webp" alt="Kofeina — pattern" loading="lazy"></div>
+      <div class="row m-scroll"><img style="--ar:1800/760" src="../assets/img/kof-grid.webp" alt="Kofeina — logo on a construction grid" loading="lazy"></div>
+      <div class="row m-2-full" style="--cols:1fr 1fr 1fr"><img style="--ar:1/1" src="../assets/img/kof-grid-cup.webp" alt="Kofeina — cup construction: a half circle and two circles" loading="lazy"><img style="--ar:1/1" src="../assets/img/kof-grid-bolt.webp" alt="Kofeina — lightning bolt construction, symmetrical around its centre" loading="lazy"><img style="--ar:1/1" src="../assets/img/kof-grid-cuts.webp" alt="Kofeina — letters K, F, E and N as blocks with cut-outs" loading="lazy"></div>
+      <div class="row m-keep" style="--cols:2fr 1fr"><img style="--ar:893/673" src="../assets/img/kof-mugs.webp" alt="Kofeina — mugs" loading="lazy"><img style="--ar:447/673" src="../assets/img/kof-cup.webp" alt="Kofeina — takeaway cup" loading="lazy"></div>
+      <div class="row"><img style="--ar:1354/903" src="../assets/img/kof-sign.webp" alt="Kofeina — sign" loading="lazy"></div>
+    </div>
+  </div>
+    </details>
+    <details class="work" id="royalty-in-exile">
+      <summary><img src="../assets/img/dior.webp" alt="" loading="lazy"><span class="work__title">Royalty in Exile</span><span class="work__kind">Campaign & monograph</span><span class="work__year">2026</span><span class="work__plus" aria-hidden="true"></span></summary>
+  <div class="project">
+    <div class="project__head">
+      <div class="cover"><img src="../assets/img/dior.webp" alt="Royalty in Exile — campaign poster" loading="lazy"></div>
+      <div class="panel" style="--panel:#151010;--ink:#efe7da">
+        <div class="panel__meta"><span class="mark">Campaign & monograph</span><span>2026</span></div>
+        <h3 class="panel__title">Royalty in Exile</h3>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>A fictional haute couture collection needed a story of its own.</dd><dt>Idea</dt><dd>A theme of exile and return, inspired by the legacy of Christian Dior.</dd><dt>Outcome</dt><dd>A poster series, a cover and an 8-page A5 monograph.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Posters, cover, layout, mockups</dd><dt>Tools</dt><dd>Photoshop, InDesign</dd></dl>
+        </div>
+        <p class="panel__note">Student project, not affiliated with Dior.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="row m-2-last" style="--cols:1fr 1fr 1fr"><img style="--ar:442/620" src="../assets/img/dior-cover.webp" alt="Royalty in Exile — cover" loading="lazy"><img style="--ar:442/620" src="../assets/img/dior-blue.webp" alt="Royalty in Exile — poster" loading="lazy"><img style="--ar:442/620" src="../assets/img/dior-book1.webp" alt="Royalty in Exile — monograph" loading="lazy"></div>
+      <div class="row"><img style="--ar:1354/909" src="../assets/img/dior-lift.webp" alt="Royalty in Exile — posters in a lift" loading="lazy"></div>
+      <div class="row"><img style="--ar:1354/958" src="../assets/img/dior-viz.webp" alt="Royalty in Exile — monograph mockup" loading="lazy"></div>
+    </div>
+  </div>
+    </details>
+    <details class="work" id="duolingo">
+      <summary><img src="../assets/img/duo-1.webp" alt="" loading="lazy"><span class="work__title">Duolingo</span><span class="work__kind">Social media</span><span class="work__year">2026</span><span class="work__plus" aria-hidden="true"></span></summary>
+  <div class="project">
+    <div class="project__head">
+      <div class="cover"><img src="../assets/img/duo-1.webp" alt="Duolingo — post „Mistakes are proof that you are trying”" loading="lazy"></div>
+      <div class="panel" style="--panel:#151010;--ink:#efe7da">
+        <div class="panel__meta"><span class="mark">Social media</span><span>2026</span></div>
+        <h3 class="panel__title">Duolingo</h3>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>The posts had to sound like the brand, not like an ad for a course.</dd><dt>Idea</dt><dd>The mascot, the streak and plenty of self-irony.</dd><dt>Outcome</dt><dd>Three 4:5 posts in one typographic layout.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Post series, copy</dd><dt>Tools</dt><dd>Figma</dd></dl>
+        </div>
+        <p class="panel__note">Student project, not affiliated with Duolingo.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="row" style="--cols:1fr 1fr"><img style="--ar:670/838" src="../assets/img/duo-2.webp" alt="Duolingo — post „keep yourself hydrated”" loading="lazy"><img style="--ar:670/838" src="../assets/img/duo-3.webp" alt="Duolingo — post „one lesson could fix us both”" loading="lazy"></div>
+    </div>
+  </div>
+    </details>
+    <details class="work" id="wamt">
+      <summary><img src="../assets/img/wam-1.webp" alt="" loading="lazy"><span class="work__title">When Art Meets Technology</span><span class="work__kind">Presentation</span><span class="work__year">2026</span><span class="work__plus" aria-hidden="true"></span></summary>
+  <div class="project">
+    <div class="project__head">
+      <div class="cover" style="--cover:#fdbe30"><img src="../assets/img/wam-1.webp" alt="When Art Meets Technology — title slide" loading="lazy"></div>
+      <div class="panel" style="--panel:#151010;--ink:#efe7da">
+        <div class="panel__meta"><span class="mark">Presentation</span><span>2026</span></div>
+        <h3 class="panel__title sm">When Art Meets Technology</h3>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>New media art moves and glows, while a slide stands still.</dd><dt>Idea</dt><dd>Geometric typography, colourful pills and editorial photo crops.</dd><dt>Outcome</dt><dd>One visual system for the whole presentation.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Layout, visual system</dd></dl>
+        </div>
+        <p class="panel__note">Student project.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="row" style="--cols:1fr 1fr 1fr"><img style="--ar:16/9" src="../assets/img/wam-4.webp" alt="“Interact” slide — projection mapping on a tenement house" loading="lazy"><img style="--ar:16/9" src="../assets/img/wam-5.webp" alt="“Motion, touch, sound” slide — three installation shots" loading="lazy"><img style="--ar:16/9" src="../assets/img/wam-6.webp" alt="“Beyond the screen” slide — photo with a text card" loading="lazy"></div>
+    </div>
+  </div>
+    </details>
+    <details class="work" id="talent">
+      <summary><img src="../assets/img/skm-2.webp" alt="" loading="lazy"><span class="work__title">Talent Can’t Be Generated</span><span class="work__kind">Social campaign</span><span class="work__year">2026</span><span class="work__plus" aria-hidden="true"></span></summary>
+  <div class="project">
+    <div class="project__head">
+      <div class="cover"><img src="../assets/img/skm-2.webp" alt="Poster “18,000 failed photos”" loading="lazy"></div>
+      <div class="panel" style="--panel:#ff5a1f;--ink:#17151a">
+        <div class="panel__meta"><span class="mark">Social campaign</span><span>2026</span></div>
+        <h3 class="panel__title sm">Talent Can’t Be Generated</h3>
+        <div class="panel__body">
+          <dl class="panel__story"><dt>Problem</dt><dd>It is easy to believe that skill can be generated.</dd><dt>Idea</dt><dd>A crossed-out prompt, and below it the hours, attempts and years that skill really takes.</dd><dt>Outcome</dt><dd>Three posters for the Tricity commuter rail (SKM), tied together by #30dniBezGeneruj (“30 days without generating”). Original title: “Talent nie ma przycisku »generuj«”.</dd></dl>
+          <dl class="panel__spec"><dt>Scope</dt><dd>Concept, slogan, poster series</dd><dt>Format</dt><dd>A-format poster, SKM trains</dd></dl>
+        </div>
+        <p class="panel__note">Shown at a mobile exhibition of photography and graphic work by WSB Merito Gdańsk students.</p>
+      </div>
+    </div>
+    <div class="gallery">
+      <div class="row" style="--cols:1fr 1fr"><img style="--ar:670/959" src="../assets/img/skm-1.webp" alt="Poster “1,240 hours of sketching”" loading="lazy"><img style="--ar:670/959" src="../assets/img/skm-3.webp" alt="Poster “6 years of guitar practice”" loading="lazy"></div>
+    </div>
+  </div>
+    </details>
   </section>
 
   <!-- O mnie -->
   <section class="about" id="about">
     <div class="about__top">
       <div class="about__text">
+        <span class="br br-hi" aria-hidden="true"></span>
         <p class="label cream about__label mark mark--red">About me</p>
-        <p class="about__big">I’m a computer graphics and multimedia student at WSB Merito in Gdańsk. Under the <em class="u">LATE MODE</em> name I make posters, branding and social media, always paying attention to detail, good light and framing.</p>
+        <p class="about__big">Under the <em class="u">LATE&nbsp;MODE<span class="br br-owal" aria-hidden="true"></span></em> name I design brands and posters. I look for one idea and carry it through everything: from the logo, through the packaging, to the poster.</p>
       </div>
       <figure class="about__fig">
         <img src="../assets/img/bigi.webp" alt="Poster “Bigi’s One Night Only DJ Set — Birthday”" loading="lazy" width="1280" height="1800">
@@ -101,334 +428,29 @@
     </div>
   </section>
 
-  <!-- Wybrane prace -->
-  <section class="works" id="work">
-    <div class="carousel" data-carousel>
-      <a class="card" href="#gaggle">
-        <div class="card__img"><img src="../assets/img/gaggle-mint.webp" alt="" loading="lazy"></div>
-        <p class="card__title">Gaggle</p><p class="card__count">27 works</p>
-      </a>
-      <a class="card" href="#rift">
-        <div class="card__img"><img src="../assets/img/rift-warm-rock.webp" alt="" loading="lazy"></div>
-        <p class="card__title">rift</p><p class="card__count">15 works</p>
-      </a>
-      <a class="card" href="#polsup">
-        <div class="card__img"><img src="../assets/img/polsup-caffeine.webp" alt="" loading="lazy"></div>
-        <p class="card__title">Polsup</p><p class="card__count">11 works</p>
-      </a>
-      <a class="card" href="#festival-54n">
-        <div class="card__img"><img src="../assets/img/54n.webp" alt="" loading="lazy"></div>
-        <p class="card__title">54°N Festival</p><p class="card__count">06 works</p>
-      </a>
-      <a class="card" href="#kofeina">
-        <div class="card__img"><img src="../assets/img/kof-mugs.webp" alt="" loading="lazy"></div>
-        <p class="card__title">Kofeina</p><p class="card__count">11 works</p>
-      </a>
-      <a class="card" href="#royalty-in-exile">
-        <div class="card__img"><img src="../assets/img/dior.webp" alt="" loading="lazy"></div>
-        <p class="card__title">Royalty in Exile</p><p class="card__count">06 works</p>
-      </a>
-      <a class="card" href="#talent">
-        <div class="card__img"><img src="../assets/img/skm-1.webp" alt="" loading="lazy"></div>
-        <p class="card__title">Talent Can’t Be Generated</p><p class="card__count">03 works</p>
-      </a>
-      <a class="card" href="#late">
-        <div class="card__img"><img src="../assets/img/late-l.webp" alt="" loading="lazy"></div>
-        <p class="card__title">LATE</p><p class="card__count">04 works</p>
-      </a>
-      <a class="card" href="#posters">
-        <div class="card__img"><img src="../assets/img/bigi.webp" alt="" loading="lazy"></div>
-        <p class="card__title">Posters</p><p class="card__count">07 works</p>
-      </a>
-      <a class="card" href="#duolingo">
-        <div class="card__img"><img src="../assets/img/duo-1.webp" alt="" loading="lazy"></div>
-        <p class="card__title">Duolingo</p><p class="card__count">03 works</p>
-      </a>
-      <a class="card" href="#wamt">
-        <div class="card__img"><img class="left" src="../assets/img/wam-1.webp" alt="" loading="lazy"></div>
-        <p class="card__title">When Art Meets Technology</p><p class="card__count">04 works</p>
-      </a>
-    </div>
-    <div class="works__arrows">
-      <button class="arrow" data-dir="-1" aria-label="Previous project">←</button>
-      <button class="arrow" data-dir="1" aria-label="Next project">→</button>
-    </div>
-    <div class="works__foot">
-      <p class="works__num">11</p>
-      <p class="works__sub">selected works</p>
-    </div>
-  </section>
-
-  <!-- 01 Gaggle -->
-  <section class="project" id="gaggle">
-    <div class="project__head">
-      <div class="cover full tall"><img src="../assets/img/gaggle-cover.webp" alt="Gaggle — three boxes stacked in a tower and a pond mint bar snapped into four" loading="lazy"></div>
-      <div class="panel" style="--panel:#11402f;--ink:#f7c9d8">
-        <div class="panel__meta"><span class="mark">Identity &amp; packaging</span><span>2027</span></div>
-        <h2 class="panel__title">Gaggle</h2>
-        <div class="panel__body">
-          <p class="panel__desc">A soap brand where the geese stick together. In the mark, four geese lock into a square because the neck of each one holds the next one in. The same mark is pressed into the bar, which snaps into four. On the box, a single goose wraps around every side and ends up catching its own tail in its beak. The letters grow out of the same neck.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Naming, logo, typeface, packaging, posters, print, animation, reel</dd><dt>Tools</dt><dd>Figma, Blender, AI-assisted editing</dd></dl>
-        </div>
-        <p class="panel__note">Concept project. The brand and products are fictional.</p>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row"><div class="film film--loop" style="--ar:1600/760"><video src="../assets/video/gaggle-logo.mp4" poster="../assets/img/gaggle-logo.webp" muted loop playsinline preload="none" aria-label="Gaggle — logotype, the letter l is a goose that stretches its neck and honks" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div></div>
-      <div class="chapter"><h3>The idea</h3><p>The soap was meant to snap into four, so the mark had to be built from four as well. A gaggle is a group of geese, so four of them lock necks. This is how the mark and the wordmark changed from the first sketch to the final version.</p></div>
-      <div class="row m-swipe" style="--cols:.8fr 1.6fr"><img style="--ar:4/5" src="../assets/img/gaggle-sketch.webp" alt="Gaggle — sketch of the gaggle mark, four geese and a ready-made font" loading="lazy"><img style="--ar:16/10;flex-basis:152vw;max-width:none" src="../assets/img/gaggle-evolution.webp" alt="Gaggle — first sketch, version 1 and version 2 of the mark and wordmark" loading="lazy"></div>
-      <div class="chapter"><h3>The mark</h3><p>Everything is measured in the width of one neck. I draw one goose, turn it three times by 90 degrees and cut each gap along the curve of the goose in front.</p></div>
-      <div class="row m-scroll" style="--mw:840px"><img style="--ar:16/10" src="../assets/img/gaggle-mark-grid.webp" alt="Gaggle — construction of the mark: circles, guides and proportions measured in neck widths" loading="lazy"></div>
-      <div class="row m-scroll" style="--mw:760px"><img style="--ar:16/5" src="../assets/img/gaggle-mark-steps.webp" alt="Gaggle — one goose turned four times by 90 degrees" loading="lazy"></div>
-      <div class="chapter"><h3>The wordmark</h3><p>The letters share one stroke width and the same two circles in every bowl. The tails of the g’s hook into each other, and the l stretches its neck above the rest.</p></div>
-      <div class="row m-scroll" style="--mw:840px"><img style="--ar:5/3" src="../assets/img/gaggle-word-grid.webp" alt="Gaggle — construction of the wordmark: stroke axis, corner circles and type lines" loading="lazy"></div>
-      <div class="chapter"><h3>The rules</h3><p>How much room the logo needs, what happens to it at 16 pixels and which backgrounds it can stand on.</p></div>
-      <div class="row" style="--cols:1fr 1fr"><img style="--ar:1/1" src="../assets/img/gaggle-clear.webp" alt="Gaggle — clear space of the logo, one letter a on every side" loading="lazy"><img style="--ar:1/1" src="../assets/img/gaggle-sizes.webp" alt="Gaggle — the mark at small sizes, from 64 to 16 pixels" loading="lazy"></div>
-      <div class="row"><img style="--ar:16/10" src="../assets/img/gaggle-versions.webp" alt="Gaggle — six colour versions of the logo" loading="lazy"></div>
-      <div class="chapter"><h3>Colour and type</h3><p>Green and pink lead the brand, lilac and blue belong to the scents, and red only goes on beaks and feet. Gaggle Display does the talking, Familjen Grotesk fills in the rest.</p></div>
-      <div class="row m-scroll" style="--mw:840px"><img style="--ar:16/9" src="../assets/img/gaggle-roles.webp" alt="Gaggle — brand colours, their roles and the sets for three scents" loading="lazy"></div>
-      <div class="row m-scroll" style="--mw:840px"><img style="--ar:16/10" src="../assets/img/gaggle-type.webp" alt="Gaggle — typography: Gaggle Display and Familjen Grotesk" loading="lazy"></div>
-      <div class="row" style="--cols:1fr 1fr"><img style="--ar:4/5" src="../assets/img/gaggle-font.webp?v=2" alt="Gaggle — Gaggle Display typeface" loading="lazy"><div class="film film--loop" style="--ar:4/5"><video src="../assets/video/gaggle-pattern.mp4" poster="../assets/img/gaggle-pattern.webp" muted loop playsinline preload="none" aria-label="Gaggle — goose pattern" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div></div>
-      <div class="chapter"><h3>Packaging</h3><p>One goose runs across every side of the box and catches its own tail. The mark is pressed into the bar, and the colour of the bar depends on the scent.</p></div>
-      <div class="row m-scroll" style="--mw:840px"><img style="--ar:89/66" src="../assets/img/gaggle-dieline.webp" alt="Gaggle — pond mint dieline, one goose across every side" loading="lazy"></div>
-      <div class="row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/gaggle-mint.webp" alt="Gaggle — pond mint box and bar" loading="lazy"><img style="--ar:4/5" src="../assets/img/gaggle-lilac.webp" alt="Gaggle — back of the wet lilac box and its bar" loading="lazy"><img style="--ar:4/5" src="../assets/img/gaggle-cold.webp" alt="Gaggle — cold water box and a bar snapped into four" loading="lazy"></div>
-      <div class="row"><div class="film film--loop" style="--ar:1440/760"><video src="../assets/video/gaggle-snap.mp4" poster="../assets/img/gaggle-snap.webp" muted loop playsinline preload="none" aria-label="Gaggle — three soap bars snap into four and close again" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div></div>
-      <div class="row"><img style="--ar:3/2" src="../assets/img/gaggle-range.webp" alt="Gaggle — three boxes and three soap bars" loading="lazy"></div>
-      <div class="chapter"><h3>In use</h3><p>The same necks carry the posters, the tissue paper, the tape and the motion.</p></div>
-      <div class="row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/gaggle-poster-pond.webp" alt="Gaggle — pond mint poster, four geese of different heights" loading="lazy"><img style="--ar:4/5" src="../assets/img/gaggle-poster-lilac.webp" alt="Gaggle — wet lilac poster, a goose neck tied in a loop" loading="lazy"><img style="--ar:4/5" src="../assets/img/gaggle-poster-cold.webp" alt="Gaggle — cold water poster, a close-up of the mark" loading="lazy"></div>
-      <div class="row m-scroll" style="--mw:760px"><img style="--ar:16/10" src="../assets/img/gaggle-print.webp" alt="Gaggle — tissue paper, business card, tape, sticker and care card" loading="lazy"></div>
-      <div class="row m-2-first" style="--cols:.5625fr .8fr .8fr"><div class="film" style="--ar:9/16"><video src="../assets/video/gaggle-reel.mp4" poster="../assets/img/gaggle-reel.webp" muted loop playsinline preload="none" aria-label="Reel: a flat dieline fills with artwork and folds into a Gaggle box" data-film></video><button class="film__btn" data-play="Play the film" data-pause="Pause the film" aria-label="Play the film"></button></div><div class="film film--loop" style="--ar:4/5"><video src="../assets/video/gaggle-mark.mp4" poster="../assets/img/gaggle-mark.webp" muted loop playsinline preload="none" aria-label="Gaggle — four geese locking into the mark" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div><div class="film film--loop" style="--ar:4/5"><video src="../assets/video/gaggle-scents.mp4" poster="../assets/img/gaggle-scents.webp" muted loop playsinline preload="none" aria-label="Gaggle — three scents: pond mint, wet lilac and cold water" data-film></video><button class="film__btn" data-play="Play the animation" data-pause="Pause the animation" aria-label="Play the animation"></button></div></div>
-    </div>
-  </section>
-
-  <!-- 02 rift -->
-  <section class="project" id="rift">
-    <div class="project__head rev">
-      <div class="cover full tall"><img src="../assets/img/rift-cover.webp" alt="rift — warm rock bottle on a wet rock" loading="lazy"></div>
-      <div class="panel" style="--panel:#1f2226;--ink:#eef2f4">
-        <div class="panel__meta"><span class="mark">Identity &amp; packaging</span><span>2026</span></div>
-        <h2 class="panel__title">rift</h2>
-        <div class="panel__body">
-          <p class="panel__desc">A home scent brand that started with a photo of a rock. I traced a crack that had caught the sun and used it as the letter “i”; the pebble next to it became the dot. The same line tears the box open, and the bottle cap looks like a stone picked up off the ground. Every colour comes from that one photo.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Name, logo, bottle, candles, packaging, posters, reel</dd><dt>Tools</dt><dd>Figma, Blender, AI</dd></dl>
-        </div>
-        <p class="panel__note">Concept project. The brand and products are fictional.</p>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row m-2" style="--cols:repeat(4,1fr)"><img style="--ar:3/8" src="../assets/img/rift-logo-1.webp" alt="rift — photo of the rock with the crack" loading="lazy"><img style="--ar:3/8" src="../assets/img/rift-logo-2.webp" alt="rift — the crack and the pebble traced" loading="lazy"><img style="--ar:3/8" src="../assets/img/rift-logo-3.webp" alt="rift — the crack turned upright" loading="lazy"><img style="--ar:3/8" src="../assets/img/rift-logo-4.webp" alt="rift — final logo with the crack as the letter i" loading="lazy"></div>
-      <div class="row m-2-first" style="--cols:.5625fr .8fr .8fr"><div class="film" style="--ar:9/16"><video src="../assets/video/rift.mp4" poster="../assets/img/rift-film.webp" muted loop playsinline preload="none" aria-label="Reel showing how a crack in a rock became the rift logo" data-film></video><button class="film__btn" data-play="Play the film" data-pause="Pause the film" aria-label="Play the film"></button></div><img style="--ar:4/5" src="../assets/img/rift-cap.webp" alt="rift — stone-shaped cap" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-shelf.webp" alt="rift — bottle on a stone shelf" loading="lazy"></div>
-      <div class="row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/rift-wet-stone.webp" alt="rift — bottle, wet stone" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-warm-rock.webp" alt="rift — bottle, warm rock" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-sea-wind.webp" alt="rift — bottle, sea wind" loading="lazy"></div>
-      <div class="row"><img style="--ar:3/2" src="../assets/img/rift-candles.webp" alt="rift — three candles: wet stone, warm rock and sea wind" loading="lazy"></div>
-      <div class="row"><img style="--ar:3/2" src="../assets/img/rift-box.webp" alt="rift — box that tears along the crack, satin foil inside" loading="lazy"></div>
-      <div class="row m-scroll" style="--mw:840px"><img style="--ar:3/2" src="../assets/img/rift-dieline.webp" alt="rift — box dieline and labels" loading="lazy"></div>
-      <div class="row m-swipe" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/rift-poster-warm-rock.webp" alt="rift — poster, warm rock" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-poster-wet-stone.webp" alt="rift — poster, wet stone" loading="lazy"><img style="--ar:4/5" src="../assets/img/rift-poster-sea-wind.webp" alt="rift — poster, sea wind" loading="lazy"></div>
-      <div class="row m-scroll" style="--mw:840px"><img style="--ar:3/2" src="../assets/img/rift-system.webp" alt="rift — logo, colours and typography" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- 03 Polsup -->
-  <section class="project" id="polsup">
-    <div class="project__head">
-      <div class="cover full"><img src="../assets/img/polsup-whey.webp" alt="Polsup — Whey 2 kg packaging" loading="lazy"></div>
-      <div class="panel" style="--panel:#3c0a80;--ink:#ffa800">
-        <div class="panel__meta"><span class="mark">Identity &amp; packaging</span><span>2026</span></div>
-        <h2 class="panel__title">Polsup</h2>
-        <div class="panel__body">
-          <p class="panel__desc">Identity and a packaging range for a fictional supplements and raw materials brand. The mark is a letter P built from a hexagon, like the one in a chemical formula. The same shape goes on every pack and holds the weight or the dose, while a pair of colours tells you what’s inside. The product reads the same way on a shelf and as a thumbnail in the shop.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Logo, packaging, labels, colour system, online shop</dd><dt>Tools</dt><dd>Figma, Photoshop</dd></dl>
-        </div>
-        <p class="panel__note">Concept project. The brand and products are fictional.</p>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row" style="--cols:1fr 1fr"><img style="--ar:4/3" src="../assets/img/polsup-caffeine.webp" alt="Polsup — Caffeine 200 mg jar" loading="lazy"><img style="--ar:4/3" src="../assets/img/polsup-chips.webp" alt="Polsup — Chips 80 g bag" loading="lazy"></div>
-      <div class="row"><img style="--ar:1800/760" src="../assets/img/polsup-logo.webp" alt="Polsup — logotype" loading="lazy"></div>
-      <div class="row m-2-last" style="--cols:1fr 1fr 1fr"><img style="--ar:1/1" src="../assets/img/polsup-construction.webp" alt="Polsup — mark construction on a 30° grid" loading="lazy"><img style="--ar:1/1" src="../assets/img/polsup-monogram.webp" alt="Polsup — P monogram" loading="lazy"><img style="--ar:1/1" src="../assets/img/polsup-pattern.webp" alt="Polsup — pattern made from the mark" loading="lazy"></div>
-      <div class="row m-scroll"><img style="--ar:2310/621" src="../assets/img/polsup-labels.webp" alt="Polsup — seven labels, each in its own colour pair" loading="lazy"></div>
-      <div class="row" style="--cols:1fr 1fr"><img style="--ar:4/3" src="../assets/img/polsup-chips-front.webp" alt="Polsup — Chips bag, front" loading="lazy"><img style="--ar:4/3" src="../assets/img/polsup-chips-back.webp" alt="Polsup — Chips bag, back with ingredients and nutrition facts" loading="lazy"></div>
-      <div class="row"><img style="--ar:1800/1003" src="../assets/img/polsup-shop.webp" alt="Polsup — online shop, desktop and mobile" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- 04 54°N Festival -->
-  <section class="project" id="festival-54n">
-    <div class="project__head rev">
-      <div class="cover" style="--cover:#ff7338"><img src="../assets/img/54n.webp" alt="54°N — festival poster, B1 format" loading="lazy"></div>
-      <div class="panel" style="--panel:#1f2c3c;--ink:#efe7da">
-        <div class="panel__meta"><span class="mark">Identity &amp; stationery</span><span>2026</span></div>
-        <h2 class="panel__title">54°N</h2>
-        <div class="panel__body">
-          <p class="panel__desc">Identity for a fictional music and art festival in Gdańsk, designed for a university course. The name comes from the city’s latitude (54°21′N), and the coordinates run through the whole system: the poster, the business cards, the envelope and the letterhead. The project covers a logo in two colour versions, a B1 poster and a set of print-ready stationery.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Logo, B1 poster, A4 letterhead, DL envelope, business cards</dd><dt>Print</dt><dd>CMYK, 3 mm bleed</dd></dl>
-        </div>
-        <p class="panel__note">Student project. The festival and line-up are fictional.</p>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row" style="--cols:1fr"><img style="--ar:3/2" src="../assets/img/54n-zestaw.webp" alt="54°N A4 letterhead, DL envelope and business cards — stationery mockup" loading="lazy"></div>
-      <div class="row m-2x" style="--cols:1fr 1fr 1.5fr 1.5fr"><img style="--ar:1/1" src="../assets/img/54n-logo-1.webp" alt="54°N logo — navy on orange" loading="lazy"><img style="--ar:1/1" src="../assets/img/54n-logo-2.webp" alt="54°N logo — orange on navy" loading="lazy"><img style="--ar:3/2" src="../assets/img/54n-wiz-85.webp?v=2" alt="54°N — 85×55 mm business cards, front and back" loading="lazy"><img style="--ar:3/2" src="../assets/img/54n-wiz-90.webp?v=2" alt="54°N — 90×50 mm business cards, front and back" loading="lazy"></div></div>
-    </div>
-  </section>
-
-  <!-- 05 Kofeina -->
-  <section class="project" id="kofeina">
-    <div class="project__head">
-      <div class="cover full"><img src="../assets/img/kof-shop.webp" alt="Kofeina — café storefront" loading="lazy"></div>
-      <div class="panel" style="--panel:#efe7da;--ink:#100a0a">
-        <div class="panel__meta"><span class="mark">Visual identity</span><span>2026</span></div>
-        <h2 class="panel__title">Kofeina</h2>
-        <div class="panel__body">
-          <p class="panel__desc">Branding for a fictional café (“kofeina” is Polish for caffeine). The mark combines a cup with a lightning bolt, the logotype is built from simple shapes, and the tagline reads “The energy you need”. A pattern and applications complete the system: mugs, storefront and signage.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Logo, tagline, pattern, mockups</dd><dt>Tools</dt><dd>Figma, Photoshop</dd></dl>
-        </div>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row" style="--cols:1fr 1fr 1fr"><img style="--ar:442/314" src="../assets/img/kof-logo.webp" alt="Kofeina — logo" loading="lazy"><img style="--ar:442/314" src="../assets/img/kof-brand.webp" alt="Kofeina — logotype with tagline" loading="lazy"><img style="--ar:442/314" src="../assets/img/kof-pattern.webp" alt="Kofeina — pattern" loading="lazy"></div>
-      <div class="row m-scroll"><img style="--ar:1800/760" src="../assets/img/kof-grid.webp" alt="Kofeina — logo on a construction grid" loading="lazy"></div>
-      <div class="row m-2-full" style="--cols:1fr 1fr 1fr"><img style="--ar:1/1" src="../assets/img/kof-grid-cup.webp" alt="Kofeina — cup construction: a half circle and two circles" loading="lazy"><img style="--ar:1/1" src="../assets/img/kof-grid-bolt.webp" alt="Kofeina — lightning bolt construction, symmetrical around its centre" loading="lazy"><img style="--ar:1/1" src="../assets/img/kof-grid-cuts.webp" alt="Kofeina — letters K, F, E and N as blocks with cut-outs" loading="lazy"></div>
-      <div class="row m-keep" style="--cols:2fr 1fr"><img style="--ar:893/673" src="../assets/img/kof-mugs.webp" alt="Kofeina — mugs" loading="lazy"><img style="--ar:447/673" src="../assets/img/kof-cup.webp" alt="Kofeina — takeaway cup" loading="lazy"></div>
-      <div class="row"><img style="--ar:1354/903" src="../assets/img/kof-sign.webp" alt="Kofeina — sign" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- 06 Royalty in Exile -->
-  <section class="project" id="royalty-in-exile">
-    <div class="project__head rev">
-      <div class="cover"><img src="../assets/img/dior.webp" alt="Royalty in Exile — campaign poster" loading="lazy"></div>
-      <div class="panel" style="--panel:#151010;--ink:#efe7da">
-        <div class="panel__meta"><span class="mark">Campaign & monograph</span><span>2026</span></div>
-        <h2 class="panel__title">Royalty in Exile</h2>
-        <div class="panel__body">
-          <p class="panel__desc">A concept campaign for a fictional haute couture collection inspired by the legacy of Christian Dior. A poster series, a cover and an 8-page A5 monograph built around the theme of exile and return.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Posters, cover, layout, mockups</dd><dt>Tools</dt><dd>Photoshop, InDesign</dd></dl>
-        </div>
-        <p class="panel__note">Student project, not affiliated with Dior.</p>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row m-2-last" style="--cols:1fr 1fr 1fr"><img style="--ar:442/620" src="../assets/img/dior-cover.webp" alt="Royalty in Exile — cover" loading="lazy"><img style="--ar:442/620" src="../assets/img/dior-blue.webp" alt="Royalty in Exile — poster" loading="lazy"><img style="--ar:442/620" src="../assets/img/dior-book1.webp" alt="Royalty in Exile — monograph" loading="lazy"></div>
-      <div class="row"><img style="--ar:1354/909" src="../assets/img/dior-lift.webp" alt="Royalty in Exile — posters in a lift" loading="lazy"></div>
-      <div class="row"><img style="--ar:1354/958" src="../assets/img/dior-viz.webp" alt="Royalty in Exile — monograph mockup" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- 07 Talent -->
-  <section class="project" id="talent">
-    <div class="project__head">
-      <div class="cover"><img src="../assets/img/skm-2.webp" alt="Poster “18,000 failed photos”" loading="lazy"></div>
-      <div class="panel" style="--panel:#ff5a1f;--ink:#17151a">
-        <div class="panel__meta"><span class="mark">Social campaign</span><span>2026</span></div>
-        <h2 class="panel__title sm">Talent Can’t Be Generated</h2>
-        <div class="panel__body">
-          <p class="panel__desc">A poster series for the Tricity commuter rail (SKM) about the work behind real skill. Each poster crosses out a prompt (“Generate an illustration”, “Generate a photo”, “Generate a song”) and replaces it with the hours, attempts or years that skill actually takes. The campaign is tied together by the hashtag #30dniBezGeneruj (“30 days without generating”). Original title: “Talent nie ma przycisku »generuj«”.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Concept, slogan, poster series</dd><dt>Format</dt><dd>A-format poster, SKM trains</dd></dl>
-        </div>
-        <p class="panel__note">Shown at a mobile exhibition of photography and graphic work by WSB Merito Gdańsk students.</p>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row" style="--cols:1fr 1fr"><img style="--ar:670/959" src="../assets/img/skm-1.webp" alt="Poster “1,240 hours of sketching”" loading="lazy"><img style="--ar:670/959" src="../assets/img/skm-3.webp" alt="Poster “6 years of guitar practice”" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- 08 LATE -->
-  <section class="project" id="late">
-    <div class="project__head rev">
-      <div class="cover" style="--cover:#8fb8de"><img src="../assets/img/late-l.webp" alt="LATE — L poster: the letter as a bed, with the words “lie down”" loading="lazy"></div>
-      <div class="panel" style="--panel:#4a1019;--ink:#8fb8de">
-        <div class="panel__meta"><span class="mark">Poster series</span><span>2026</span></div>
-        <h2 class="panel__title">LATE</h2>
-        <div class="panel__body">
-          <p class="panel__desc">Four posters, each built from a single letter. Together they spell LATE and tell the story of one sleepless night: L is a bed, A can’t fall asleep, T is the nail of a neighbour who is hanging a picture right now, and in E everyone is asleep except one. The letter is both the image and the story, and each poster has its own limited palette.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Concept, typography, poster series</dd><dt>Tools</dt><dd>Figma</dd></dl>
-        </div>
-        <p class="panel__note">Self-initiated project.</p>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row" style="--cols:1fr 1fr 1fr"><img style="--ar:4/5" src="../assets/img/late-a.webp" alt="LATE — A poster: a letter that can’t sleep, with the words “wide awake”" loading="lazy"><img style="--ar:4/5" src="../assets/img/late-t.webp" alt="LATE — T poster: the letter as a nail, with a repeated “tap”" loading="lazy"><img style="--ar:4/5" src="../assets/img/late-e.webp" alt="LATE — E poster: rows of sleeping letters, one with its eye open" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- 09 Plakaty -->
-  <section class="project" id="posters">
-    <div class="project__head">
-      <div class="cover"><img src="../assets/img/bigi.webp" alt="Poster Bigi’s One Night Only DJ Set — Birthday" loading="lazy"></div>
-      <div class="panel" style="--panel:#c4161c;--ink:#efe7da">
-        <div class="panel__meta"><span class="mark">Posters</span><span>2026</span></div>
-        <h2 class="panel__title">Posters</h2>
-        <div class="panel__body">
-          <p class="panel__desc">Self-initiated posters where portrait, motion and typography work together. I keep coming back to blur, glow and hand lettering. The poster for Bigi’s birthday DJ set (A3, print-ready) is the first one signed with the Late Mode monogram.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Event posters, personal work, ad concept</dd><dt>Tools</dt><dd>Photoshop</dd></dl>
-        </div>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row m-2" style="--cols:1fr 1fr 1fr 1fr"><img style="--ar:328/464" src="../assets/img/kanye.webp" alt="Kanye West poster" loading="lazy"><img style="--ar:328/464" src="../assets/img/col.webp" alt="City of Lights poster" loading="lazy"><img style="--ar:328/464" src="../assets/img/drake.webp" alt="Drake poster" loading="lazy"><img style="--ar:328/464" src="../assets/img/away-m.webp" alt="Away poster — mockup" loading="lazy"></div>
-      <div class="row m-2-first" style="--cols:577fr 355fr 355fr"><img style="--ar:577/502" src="../assets/img/col-m.webp" alt="City of Lights poster — mockup" loading="lazy"><img style="--ar:355/502" src="../assets/img/kendrick.webp" alt="Kendrick Lamar poster" loading="lazy"><img style="--ar:355/502" src="../assets/img/jcole.webp" alt="J. Cole poster" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- 10 Duolingo -->
-  <section class="project" id="duolingo">
-    <div class="project__head rev">
-      <div class="cover"><img src="../assets/img/duo-1.webp" alt="Duolingo — post „Mistakes are proof that you are trying”" loading="lazy"></div>
-      <div class="panel" style="--panel:#151010;--ink:#efe7da">
-        <div class="panel__meta"><span class="mark">Social media</span><span>2026</span></div>
-        <h2 class="panel__title">Duolingo</h2>
-        <div class="panel__body">
-          <p class="panel__desc">A concept series of Instagram posts in the brand’s voice: the mascot, the streak and plenty of self-irony. 4:5 format, one typographic layout across the whole series.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Post series, copy</dd><dt>Tools</dt><dd>Figma</dd></dl>
-        </div>
-        <p class="panel__note">Student project, not affiliated with Duolingo.</p>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row" style="--cols:1fr 1fr"><img style="--ar:670/838" src="../assets/img/duo-2.webp" alt="Duolingo — post „keep yourself hydrated”" loading="lazy"><img style="--ar:670/838" src="../assets/img/duo-3.webp" alt="Duolingo — post „one lesson could fix us both”" loading="lazy"></div>
-    </div>
-  </section>
-
-  <!-- 11 When Art Meets Technology -->
-  <section class="project" id="wamt">
-    <div class="project__head">
-      <div class="cover" style="--cover:#fdbe30"><img src="../assets/img/wam-1.webp" alt="When Art Meets Technology — title slide" loading="lazy"></div>
-      <div class="panel" style="--panel:#151010;--ink:#efe7da">
-        <div class="panel__meta"><span class="mark">Presentation</span><span>2026</span></div>
-        <h2 class="panel__title sm">When Art Meets Technology</h2>
-        <div class="panel__body">
-          <p class="panel__desc">A presentation about new media art and interactive installations. The visual system combines geometric typography, colourful pills and editorial photo crops.</p>
-          <dl class="panel__spec"><dt>Scope</dt><dd>Layout, visual system</dd></dl>
-        </div>
-      </div>
-    </div>
-    <div class="gallery">
-      <div class="row" style="--cols:1fr 1fr 1fr"><img style="--ar:16/9" src="../assets/img/wam-4.webp" alt="“Interact” slide — projection mapping on a tenement house" loading="lazy"><img style="--ar:16/9" src="../assets/img/wam-5.webp" alt="“Motion, touch, sound” slide — three installation shots" loading="lazy"><img style="--ar:16/9" src="../assets/img/wam-6.webp" alt="“Beyond the screen” slide — photo with a text card" loading="lazy"></div>
-    </div>
-  </section>
-
   <!-- Kontakt -->
   <section class="contact" id="contact">
+    <span class="br br-faktura" aria-hidden="true"></span>
     <div class="contact__meta">
       <span class="mark">Contact</span>
       <span>Open to projects</span>
     </div>
-    <h2 class="contact__big">Let’s talk</h2>
+    <div class="contact__mid"><h2 class="contact__big">Let’s talk</h2><a class="dm" href="https://www.instagram.com/latemode_/" target="_blank" rel="noopener" aria-label="Instagram @latemode_"><span class="br br-dm" aria-hidden="true"></span><span class="br br-me" aria-hidden="true"></span></a></div>
     <div class="contact__bottom">
       <p class="contact__text">Looking for a designer with character, for your team or for one project? Drop me a line.</p>
       <div class="contact__right">
         <a class="social" href="mailto:lubomirskimaciej@gmail.com">Email — lubomirskimaciej@gmail.com →</a><br>
         <a class="social" href="https://www.instagram.com/latemode_/" target="_blank" rel="noopener">Instagram — @latemode_ ↗</a>
-        <p>Rumia, Tricity, Poland<br>Posters · Branding · Social media</p>
+        <p>Gdańsk, Poland<br>Posters · Branding · Social media</p>
       </div>
     </div>
   </section>
 </main>
 
+<div class="signoff" aria-hidden="true"><span class="br br-late" aria-hidden="true"></span><span>MODE</span></div>
 <footer class="footer">
-  <a href="#hero" aria-label="Back to top"><img src="../assets/monogram-stopka.svg" alt="Monogram LM" width="38" height="24"></a>
-  <p class="label">© 2026 Maciej Lubomirski · Late Mode · All rights reserved</p>
+  <a href="#hero" aria-label="Back to top"><span class="lm lm--s"></span></a>
+  <p class="label">© 2027 Maciej Lubomirski · Late Mode · All rights reserved</p>
 </footer>
 
 <div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog" aria-label="Work preview">
@@ -438,7 +460,7 @@
 
 <!-- Language choice (first visit) -->
 <div class="langgate" id="langgate" tabindex="-1" role="dialog" aria-modal="true" aria-label="Wybierz język / Choose language">
-  <img class="langgate__mono" src="../assets/monogram-lm.svg" alt="Late Mode" width="70" height="45">
+  <span class="lm langgate__mono"></span>
   <div class="langgate__label">
     <p class="label cream">Choose language</p>
     <p class="label">Wybierz język</p>
@@ -450,6 +472,6 @@
   </div>
 </div>
 
-<script src="../script.js?v=7"></script>
+<script src="../script.js?v=8"></script>
 </body>
 </html>
